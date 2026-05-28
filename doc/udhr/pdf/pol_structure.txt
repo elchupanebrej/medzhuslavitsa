@@ -1,0 +1,8 @@
+
+=== Left (Medzhuslavica PL) ===
+hrs=0, total p=50, strong p=0
+Total blocks: 64
+
+=== Right (Purified PL) ===
+hrs=0, total p=50, strong p=0
+Total blocks: 64

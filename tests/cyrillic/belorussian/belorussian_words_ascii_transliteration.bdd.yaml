@@ -1,0 +1,110 @@
+Name: Belorussian words are transliterated to ASCII
+Steps:
+  - Given: I have a word <before_transliteration>
+  - When: I transliterate word to ASCII
+  - Then: I must get ASCII transliterated word <ascii_transliterated>
+  - When: I transliterate ASCII word to dz-ASCII
+  - Then: I must get dz-ASCII transliterated word <dz_ascii_transliterated>
+  - When: I transliterate ASCII word to compact-ASCII
+  - Then: I must get compact-ASCII transliterated word <compact_ascii_transliterated>
+  - When: I transliterate compact-ASCII word to Unicode
+  - Then: I must get Unicode transliterated word <compact_unicode_transliterated>
+  - When: I transliterate ASCII word to Unicode
+  - Then: I must get Unicode transliterated word <unicode_transliterated>
+
+Examples:
+  - Table:
+      Parameters:
+        - before_transliteration
+        - ascii_transliterated
+        - dz_ascii_transliterated
+        - compact_ascii_transliterated
+        - compact_unicode_transliterated
+        - unicode_transliterated
+      Values:
+        # Rule: Йотовані голосні (ja -> a̧) - седиль під голосною для передачі попереднього /j/
+        - [ яблык, jablyk, "jablyk", "jablyk", "a̧blık", "a̧blık" ]
+        
+        # Rule: Пост-дентальні африкати (dz -> z̨) + палаталізовані приголосні (n' -> ń)
+        - [ адзінства, "adz'ynstva", "adzinstva", "axinstva", "aź̧ıns̨va", "adźınstva" ]
+        
+        # Rule: Ретрофлексні приголосні (`zh ->  ̀ž) + йотовані голосні (y -> ı)
+        - [ вожык, "vo`zhyk", "vo`zhyk", "vo`zhyk", voz̏ık, voz̏ık ]
+        
+        # Rule: Йотовані голосні (ju -> u̧) - седиль під голосною
+        - [ юнак, junak, "junak", "junak", "u̧nak", "u̧nak" ]
+        
+        # Rule: Палаталізовані приголосні (p' -> ṕ, c' -> ş́)
+        - [ пяць, "p'at|s'", "p'ac'", "p'ac'", "ṕaş́", "ṕaş́" ]
+        
+        # Rule: Палаталізовані приголосні (s' -> ś) + йотовані голосні (ja -> a̧)
+        - [ сям'я, s'amja, s'amja, s'amja, śama̧, śama̧ ]
+        
+        # Rule: Йотовані голосні (je -> ȩ) + пост-дентальні африкати (sc -> ş́)
+        - [ з'есці, "zjest|s'y", zjesci, zjesci, zȩsş́ı, zȩsş́ı ]
+        
+        # Rule: Йотовані голосні (je -> ȩ) - седиль під голосною
+        - [ аб'ект, abjekt, abjekt, abjekt, abȩkt, abȩkt ]
+        
+        # Rule: Йотовані голосні (je -> ȩ) + пост-дентальні африкати (dz -> z̨)
+        - [ пад'езд, padjezd, padjezd, padjezd, padȩz̨, padȩzd ]
+        
+        # Rule: Базові літери без діакритик
+        - [ горад, gorad, "gorad", "gorad", "gorad", "gorad" ]
+        
+        # Rule: Фронтовані голосні (i -> ı́) + йотовані голосні (ja -> a̧)
+        - [ украіна, "ukra'yna", "ukraina", "ukraina", "ukraı́na", "ukraı́na" ]
+        
+        # Rule: Палаталізовані приголосні (k' -> ḱ) + йотовані голосні (je -> ȩ) + складові голосні (eŭ -> ȩŭ)
+        - [ кіеў, "k'yjeuw", "kijeuw", "kijeuw", "ḱıȩŭ", "ḱıȩŭ" ]
+        
+        # Rule: Палаталізовані приголосні (l' -> ĺ) + складові голосні (oŭ -> oŭ)
+        - [ львоў, "l'vouw", "l'vouw", "l'vouw", "ĺvoŭ", "ĺvoŭ" ]
+        
+        # Rule: Фрикативізовані приголосні (kh -> ǩ) + складові голосні (aŭ -> aŭ)
+        - [ харкаў, kharkauw, "kharkauw", "kharkauw", "ǩarkaŭ", "ǩarkaŭ" ]
+        
+        # Rule: Базові літери без діакритик
+        - [ адэса, adesa, "adesa", "adesa", "adesa", "adesa" ]
+        
+        # Rule: Йотовані голосні (j -> ȷ́) - седиль під голосною
+        - [ край, kraj, "kraj", "kraj", "kraȷ́", "kraȷ́" ]
+        
+        # Rule: Фронтовані голосні (i -> ı́) + палаталізовані приголосні (g' -> ǵ, r' -> ŕ) + йотовані голосні (ja -> a̧)
+        - [ гісторыя, "g'ystoryja", "gistoryja", "gistoryja", "ǵıs̨orıa̧", "ǵıstorıa̧" ]
+        
+        # Rule: Ретрофлексні приголосні (`ch ->  ̀ş̌)
+        - [ ноч, "not|`sh", "no`ch", "no`ch", noş̏, noş̏ ]
+        
+        # Rule: Пост-дентальні африкати (c -> ş)
+        - [ царква, "t|sarkva", "carkva", "carkva", "şarkva", "şarkva" ]
+        
+        # Rule: Ретрофлексні приголосні (`sh ->  ̀š) + палаталізовані приголосні (m' -> ḿ, l' -> ĺ)
+        - [ шмель, "`shm'el'", "`shm'el'", "`shm'el'", s̏ḿeĺ, s̏ḿeĺ ]
+        
+        # Rule: Ретрофлексні приголосні (`sh ->  ̀š) + пред-дентальні африкати (t -> š̨)
+        - [ штаны, "`shtany", "`shtany", "`shtany", s̏tanı, s̏tanı ]
+        
+        # Rule: Ретрофлексні приголосні (`sh ->  ̀š, `ch ->  ̀ş̌)
+        - [ шчупак, "`sht|`shupak", "`sh`chupak", "`sh`chupak", s̏ş̏upak, s̏ş̏upak ]
+        
+        # Rule: Назальні голосні (a~ -> ã)
+        - [ ра~ка, "ra~ka", "ra~ka", "ra~ka", "rãka", "rãka" ]
+        
+        # Rule: Фронтовані голосні (i -> ı́) + палаталізовані приголосні (g' -> ǵ, r' -> ŕ) + йотовані голосні (ja -> a̧, j -> ȷ́)
+        - [ гісторыяй, "g'ystoryjaj", "gistoryjaj", "gistoryjaj", "ǵıs̨orıa̧ȷ́", "ǵıstorıa̧ȷ́" ]
+        
+        # Rule: Складові голосні (ŭ -> ŭ)
+        - [ ў, uw, "uw", "uw", "ŭ", "ŭ" ]
+        
+        # Rule: Йотовані голосні (ja -> a̧, je -> ȩ)
+        - [ яе, jaje, "jaje", "jaje", "a̧ȩ", "a̧ȩ" ]
+        
+        # Rule: Палаталізовані приголосні (l' -> ĺ) + ретрофлексні приголосні (`sh ->  ̀š, `ch ->  ̀ş̌)
+        - [ ляшч, "l'a`sht|`sh", "l'a`sh`ch", "l'a`sh`ch", ĺas̏ş̏, ĺas̏ş̏ ]
+        
+        # Rule: Йотовані голосні (jo -> o̧) - седиль під голосною
+        - [ йота, jota, "jota", "jota", "o̧ta", "o̧ta" ]
+        
+        # Rule: Ретрофлексні приголосні (`sh ->  ̀š) - грав над приголосною
+        - [ шар, "`shar", "`shar", "`shar", s̏ar, s̏ar ]

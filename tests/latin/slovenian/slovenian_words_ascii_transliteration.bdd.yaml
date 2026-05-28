@@ -1,0 +1,50 @@
+Name: Slovenian words are transliterated to ASCII
+Steps:
+- {Given: I have a word <before_transliteration>}
+- {When: I transliterate word to ASCII}
+- {Then: I must get ASCII transliterated word <ascii_transliterated>}
+- {When: I transliterate ASCII word to dz-ASCII}
+- {Then: I must get dz-ASCII transliterated word <dz_ascii_transliterated>}
+- {When: I transliterate ASCII word to compact-ASCII}
+- {Then: I must get compact-ASCII transliterated word <compact_ascii_transliterated>}
+- {When: I transliterate compact-ASCII word to Unicode}
+- {Then: I must get Unicode transliterated word <compact_unicode_transliterated>}
+- {When: I transliterate ASCII word to Unicode}
+- {Then: I must get Unicode transliterated word <unicode_transliterated>}
+Examples:
+- Table:
+    Parameters: [before_transliteration, ascii_transliterated, dz_ascii_transliterated, compact_ascii_transliterated, compact_unicode_transliterated, unicode_transliterated]
+    Values:
+    - [jabolko, jabolko, jabolko, jabolko, a̧bolko, a̧bolko]
+    - [enotnost, enotnost, enotnost, enotnost, enotnos̨, enotnost]
+    - [jež, jezh, jezh, jezh, ȩž, ȩž]
+    - [junak, junak, junak, junak, u̧nak, u̧nak]
+    - [pet, pet, pet, pet, pet, pet]
+    - [družina, druzhina, druzhina, druzhina, druz̋ına, druz̋ına]
+    - [pojesti, pojesti, pojesti, pojesti, poȩś̨ı, poȩst́ı]
+    - [objekt, objekt, objekt, objekt, obȩkt, obȩkt]
+    - [vhod, vkhod, vkhod, vkhod, vǩod, vǩod]
+    - [mesto, mesto, mesto, mesto, mes̨o, mesto]
+    - [ukrajina, ukrajina, ukrajina, ukrajina, ukraı̧na, ukraı̧na]
+    - [kijev, kijev, kijev, kijev, ḱıȩv, ḱıȩv]
+    - [lvov, lvov, lvov, lvov, lvov, lvov]
+    - [harkov, kharkov, kharkov, kharkov, ǩarkov, ǩarkov]
+    - [odesa, odesa, odesa, odesa, odesa, odesa]
+    - [kraj, kraj, kraj, kraj, kraȷ́, kraȷ́]
+    - [zgodovina, zgodovina, zgodovina, zgodovina, zgodov́ına, zgodov́ına]
+    - [noč, not|sh, noch, noch, noş̌, noş̌]
+    - [cerkev, t|serkev, cerkev, cerkev, şerkev, şerkev]
+    - [džmarac, d|zhmarat|s, xhmarac, xhmarac, ž̧maraş, ž̧maraş]
+    - [ščuka, sht|shuka, shchuka, shchuka, šş̌uka, šş̌uka]
+    - [re~ka, re~ka, re~ka, re~ka, rẽka, rẽka]
+    - [zgodovino, zgodovino, zgodovino, zgodovino, zgodov́ıno, zgodov́ıno]
+    - [u, u, u, u, u, u]
+    - [njena, n'ena, n'ena, n'ena, ńena, ńena]
+    - [leš, lesh, lesh, lesh, leš, leš]
+    - [jota, jota, jota, jota, o̧ta, o̧ta]
+    - [šar, shar, shar, shar, šar, šar]
+    - [dijak, dijak, dijak, dijak, d́ıa̧k, d́ıa̧k]
+    - [ljubezen, l'ubezen, l'ubezen, l'ubezen, ĺubezen, ĺubezen]
+    - [njega, n'ega, n'ega, n'ega, ńega, ńega]
+    - [cirilica, t|sirilit|sa, cirilica, cirilica, ş́ıŕıĺışa, ş́ıŕıĺışa]
+    - [džem, d|zhem, xhem, xhem, ž̧em, ž̧em]

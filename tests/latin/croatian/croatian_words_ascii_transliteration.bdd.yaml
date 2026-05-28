@@ -1,0 +1,50 @@
+Name: Croatian words are transliterated to ASCII
+Steps:
+- {Given: I have a word <before_transliteration>}
+- {When: I transliterate word to ASCII}
+- {Then: I must get ASCII transliterated word <ascii_transliterated>}
+- {When: I transliterate ASCII word to dz-ASCII}
+- {Then: I must get dz-ASCII transliterated word <dz_ascii_transliterated>}
+- {When: I transliterate ASCII word to compact-ASCII}
+- {Then: I must get compact-ASCII transliterated word <compact_ascii_transliterated>}
+- {When: I transliterate compact-ASCII word to Unicode}
+- {Then: I must get Unicode transliterated word <compact_unicode_transliterated>}
+- {When: I transliterate ASCII word to Unicode}
+- {Then: I must get Unicode transliterated word <unicode_transliterated>}
+Examples:
+- Table:
+    Parameters: [before_transliteration, ascii_transliterated, dz_ascii_transliterated, compact_ascii_transliterated, compact_unicode_transliterated, unicode_transliterated]
+    Values:
+    - [jabuka, jabuka, jabuka, jabuka, a̧buka, a̧buka]
+    - [jedinstvo, jedinstvo, jedinstvo, jedinstvo, ȩd́ıns̨vo, ȩd́ınstvo]
+    - [jež, je`zh, je`zh, je`zh, ȩz̏, ȩz̏]
+    - [junak, junak, junak, junak, u̧nak, u̧nak]
+    - [pet, pet, pet, pet, pet, pet]
+    - [porodica, porodit|sa, porodica, prwdica, pr̆d́ışa, porod́ışa]
+    - [pojesti, pojesti, pojesti, pojesti, poȩś̨ı, poȩst́ı]
+    - [objekat, objekat, objekat, objekat, obȩkat, obȩkat]
+    - [ulaz, ulaz, ulaz, ulaz, ulaz, ulaz]
+    - [grad, grad, grad, grad, grad, grad]
+    - [ukrajina, ukrajina, ukrajina, ukrajina, ukraı̧na, ukraı̧na]
+    - [kijev, kijev, kijev, kijev, ḱıȩv, ḱıȩv]
+    - [lvov, lvov, lvov, lvov, lvov, lvov]
+    - [harkov, kharkov, kharkov, kharkov, ǩarkov, ǩarkov]
+    - [odesa, odesa, odesa, odesa, odesa, odesa]
+    - [kraj, kraj, kraj, kraj, kraȷ́, kraȷ́]
+    - [istorija, istorija, istorija, istorija, ı́s̨oŕıa̧, ı́stoŕıa̧]
+    - [noć, not|sh', noch', noch', noş̋, noş̋]
+    - [crkva, t|srkva, crkva, crkva, şrkva, şrkva]
+    - [džmarac, d|`zhmarat|s, '`xhmarac', '`xhmarac', z̧̏maraş, z̧̏maraş]
+    - [štuka, '`shtuka', '`shtuka', '`shtuka', s̏tuka, s̏tuka]
+    - [re~ka, re~ka, re~ka, re~ka, rẽka, rẽka]
+    - [istorijom, istorijom, istorijom, istorijom, ı́s̨oŕıo̧m, ı́stoŕıo̧m]
+    - [u, u, u, u, u, u]
+    - [njena, n'ena, n'ena, n'ena, ńena, ńena]
+    - [leš, le`sh, le`sh, le`sh, les̏, les̏]
+    - [jota, jota, jota, jota, o̧ta, o̧ta]
+    - [šar, '`shar', '`shar', '`shar', s̏ar, s̏ar]
+    - [đak, d|zh'ak, xh'ak, xh'ak, z̧̋ak, z̧̋ak]
+    - [ljubav, l'ubav, l'ubav, l'ubav, ĺubav, ĺubav]
+    - [njega, n'ega, n'ega, n'ega, ńega, ńega]
+    - [ćirilica, t|sh'irilit|sa, chirilica, chirilica, ş̋ıŕıĺışa, ş̋ı́ŕıĺışa]
+    - [džem, d|`zhem, '`xhem', '`xhem', z̧̏em, z̧̏em]

@@ -1,0 +1,544 @@
+
+--- bel ---
+Left blocks: 73, Right blocks: 73
+Left sections: 32, Right sections: 32
+  1. L: 'Uśeaguĺnaȩ\r\npravoglas̏enńe pra'  |  R: 'Усеагульнае\r\nправоглашэнне пр'
+  2. L: 'PradmovaPrımau̧ş̏ı pad uvagu, s̏to prıznanńe godna'  |  R: 'ПрадмоваПрымаючы пад увагу, што прызнанне годнасці'
+  3. L: 'Artıkul 1Uśe ĺuź̧ı naraz̧̏au̧şşa svabodnıḿı ı́ roŭ'  |  R: 'Артыкул 1Усе людзі нараджаюцца свабоднымі і роўным'
+  4. L: 'Artıkul 2Koz̏nı ş̏alav́ek pav́ıńen valodaş́ uśıḿı '  |  R: 'Артыкул 2Кожны чалавек павінен валодаць усімі прав'
+  5. L: 'Artıkul 3Koz̏nı ş̏alav́ek maȩ prava na z̏ışş́o, na'  |  R: 'Артыкул 3Кожны чалавек мае права на жыццё, на сваб'
+  6. L: 'Artıkul 4Ńıǩto ńe pav́ıńen utrımĺıvaşşa ŭ rabs̨v́e'  |  R: 'Артыкул 4Ніхто не павінен утрымлівацца ў рабстве а'
+  7. L: 'Artıkul 5Ńıǩto ńe pav́ıńen padv́argaşşa katavanńam'  |  R: 'Артыкул 5Ніхто не павінен падвяргацца катаванням а'
+  8. L: 'Artıkul 6Koz̏nı ş̏alav́ek, ź̧e b o̧n ńı znaǩoź̧ıŭś'  |  R: 'Артыкул 6Кожны чалавек, дзе б ён ні знаходзіўся, м'
+  9. L: 'Artıkul 7Uśe ĺuź̧ı roŭnıa̧ ṕerad zakonam ı́ mau̧ş́'  |  R: 'Артыкул 7Усе людзі роўныя перад законам і маюць пр'
+  10. L: 'Artıkul 8Koz̏nı ş̏alav́ek maȩ prava na ź̧eȷ́snaȩ a'  |  R: 'Артыкул 8Кожны чалавек мае права на дзейснае аднаў'
+  11. L: 'Artıkul 9Ńıǩto ńe moz̏a bış́ padv́ergnutı advoĺnam'  |  R: 'Артыкул 9Ніхто не можа быць падвергнуты адвольнаму'
+  12. L: 'Artıkul 10Koz̏nı ş̏alav́ek, dĺa vıznaş̏enńa a̧go p'  |  R: 'Артыкул 10Кожны чалавек, для вызначэння яго правоў'
+  13. L: 'Artıkul 11\r\nKoz̏nı ş̏alav́ek, abv́ınava'  |  R: 'Артыкул 11\r\nКожны чалавек, абвінавачаны'
+  14. L: 'Artıkul 12Ńıǩto ńe moz̏a padv́argaşşa advoĺnamu ŭḿ'  |  R: 'Артыкул 12Ніхто не можа падвяргацца адвольнаму ўмя'
+  15. L: 'Artıkul 13\r\nKoz̏nı ş̏alav́ek maȩ prava'  |  R: 'Артыкул 13\r\nКожны чалавек мае права сва'
+  16. L: 'Artıkul 14\r\nKoz̏nı ş̏alav́ek maȩ prava'  |  R: 'Артыкул 14\r\nКожны чалавек мае права шук'
+  17. L: 'Artıkul 15\r\nKoz̏nı ş̏alav́ek maȩ prava'  |  R: 'Артыкул 15\r\nКожны чалавек мае права на'
+  18. L: 'Artıkul 16\r\nMuz̏ş̏ını ı́ z̏anş̏ını, a̧ḱ'  |  R: 'Артыкул 16\r\nМужчыны і жанчыны, якія дас'
+  19. L: 'Artıkul 17\r\nKoz̏nı ş̏alav́ek maȩ prava'  |  R: 'Артыкул 17\r\nКожны чалавек мае права вал'
+  20. L: 'Artıkul 18Koz̏nı ş̏alav́ek maȩ prava na svabodu du'  |  R: 'Артыкул 18Кожны чалавек мае права на свабоду думкі'
+  21. L: 'Artıkul 19Koz̏nı ş̏alav́ek maȩ prava na svabodu ṕe'  |  R: 'Артыкул 19Кожны чалавек мае права на свабоду перак'
+  22. L: 'Artıkul 20\r\nKoz̏nı ş̏alav́ek maȩ prava'  |  R: 'Артыкул 20\r\nКожны чалавек мае права на'
+  23. L: 'Artıkul 21\r\nKoz̏nı ş̏alav́ek maȩ prava'  |  R: 'Артыкул 21\r\nКожны чалавек мае права пры'
+  24. L: 'Artıkul 22Koz̏nı ş̏alav́ek, a̧k ş̏ĺen gramads̨va, '  |  R: 'Артыкул 22Кожны чалавек, як член грамадства, мае п'
+  25. L: 'Artıkul 23\r\nKoz̏nı ş̏alav́ek maȩ prava'  |  R: 'Артыкул 23\r\nКожны чалавек мае права на'
+  26. L: 'Artıkul 24Koz̏nı ş̏alav́ek maȩ prava na adpaş̏ınak'  |  R: 'Артыкул 24Кожны чалавек мае права на адпачынак і в'
+  27. L: 'Artıkul 25\r\nKoz̏nı ş̏alav́ek maȩ prava'  |  R: 'Артыкул 25\r\nКожны чалавек мае права на'
+  28. L: 'Artıkul 26\r\nKoz̏nı ş̏alav́ek maȩ prava'  |  R: 'Артыкул 26\r\nКожны чалавек мае права на'
+  29. L: 'Artıkul 27\r\nKoz̏nı ş̏alav́ek maȩ prava'  |  R: 'Артыкул 27\r\nКожны чалавек мае права сва'
+  30. L: 'Artıkul 28Koz̏nı ş̏alav́ek maȩ prava na gramadsḱı '  |  R: 'Артыкул 28Кожны чалавек мае права на грамадскі і м'
+  31. L: 'Artıkul 29\r\nKoz̏nı ş̏alav́ek maȩ abav́a'  |  R: 'Артыкул 29\r\nКожны чалавек мае абавязкі'
+  32. L: 'Artıkul 30Ńıs̏to ŭ getım Pravoglas̏enńı ńe moz̏a b'  |  R: 'Артыкул 30Нішто ў гэтым Правоглашэнні не можа быць'
+HTML written to C:\Users\bulky\Projects\interslavic\udhr_bel_temp.html
+Generating PDF with Edge headless...
+PDF generated: C:\Users\bulky\Projects\interslavic\udhr_bel.pdf
+Size: 154 KB
+
+--- bos ---
+Left blocks: 64, Right blocks: 64
+Left sections: 32, Right sections: 32
+  1. L: 'Opş̋a obznana o prav́ıma\r\nş̏ovȩka'  |  R: 'Opća obznana o pravima\r\nčovjekaI'
+  2. L: 'PreambulaBuduş̋ı da su pŕıznavańe uroz̧̋enog dos̨o'  |  R: 'PreambulaBudući da su priznavanje urođenog dostoja'
+  3. L: 'Ş̏lan 1Sva ĺudska b́ış̋a raz̧̋au̧ se slobodna ı́ ȩ'  |  R: 'Član 1Sva ljudska bića rađaju se slobodna i jednak'
+  4. L: 'Ş̏lan 2Svakome su dos̨upna sva prava ı́ slobode na'  |  R: 'Član 2Svakome su dostupna sva prava i slobode nave'
+  5. L: 'Ş̏lan 3Svako ı́ma pravo na z̏́ıvot, slobodu ı́ oso'  |  R: 'Član 3Svako ima pravo na život, slobodu i osobnu s'
+  6. L: 'Ş̏lan 4Ńıko ne sḿıȩ b́ıt́ı drz̏an u rops̨vu ı́ĺı r'  |  R: 'Član 4Niko ne smije biti držan u ropstvu ili ropsk'
+  7. L: 'Ş̏lan 5Ńıko ne sḿıȩ b́ıt́ı podvrgnut muş̏eńu ı́ĺı '  |  R: 'Član 5Niko ne smije biti podvrgnut mučenju ili okr'
+  8. L: 'Ş̏lan 6Svako ı́ma pravo da se svagdȩ pred zakn̆m p'  |  R: 'Član 6Svako ima pravo da se svagdje pred zakonom p'
+  9. L: 'Ş̏lan 7Sv́ı su pred zakn̆m ȩdnaḱı ı́ ı́mau̧ pravo,'  |  R: 'Član 7Svi su pred zakonom jednaki i imaju pravo, b'
+  10. L: 'Ş̏lan 8Svako ı́ma pravo na dȩlotvorna pravna sreds'  |  R: 'Član 8Svako ima pravo na djelotvorna pravna sredst'
+  11. L: 'Ş̏lan 9Ńıko ne sḿıȩ b́ıt́ı podvrgnut samovoĺnom uk'  |  R: 'Član 9Niko ne smije biti podvrgnut samovoljnom uhi'
+  12. L: 'Ş̏lan 10Svako ı́ma pravo da ga u punoȷ́ ȩdnakoś̨ı '  |  R: 'Član 10Svako ima pravo da ga u punoj jednakosti po'
+  13. L: 'Ş̏lan 11\r\nSvako ko ȩ optuz̏en za kŕıv́ı'  |  R: 'Član 11\r\nSvako ko je optužen za krivičn'
+  14. L: 'Ş̏lan 12Ńıko ne sḿıȩ b́ıt́ı ı́zvrgnut samovoĺnom ḿ'  |  R: 'Član 12Niko ne smije biti izvrgnut samovoljnom mij'
+  15. L: 'Ş̏lan 13\r\nSvako ı́ma pravo na slobodu k'  |  R: 'Član 13\r\nSvako ima pravo na slobodu kre'
+  16. L: 'Ş̏lan 14\r\nSvako ı́ma pravo traz̏́ıt́ı ı'  |  R: 'Član 14\r\nSvako ima pravo tražiti i uživ'
+  17. L: 'Ş̏lan 15\r\nSvako ı́ma pravo na drz̏avĺan'  |  R: 'Član 15\r\nSvako ima pravo na državljanst'
+  18. L: 'Ş̏lan 16\r\nPunoĺetńı mus̏karş́ı ı́ z̏ene'  |  R: 'Član 16\r\nPunoljetni muškarci i žene, be'
+  19. L: 'Ş̏lan 17\r\nSvako ı́ma pravo da sam posȩd'  |  R: 'Član 17\r\nSvako ima pravo da sam posjedu'
+  20. L: 'Ş̏lan 18Svako ı́ma pravo na slobodu ḿısĺı, savȩś̨ı'  |  R: 'Član 18Svako ima pravo na slobodu misli, savjesti '
+  21. L: 'Ş̏lan 19Svako ı́ma pravo na slobodu ḿıs̏ĺeńa ı́ ı́'  |  R: 'Član 19Svako ima pravo na slobodu mišljenja i izra'
+  22. L: 'Ş̏lan 20\r\nSvako ı́ma pravo na slobodu ḿ'  |  R: 'Član 20\r\nSvako ima pravo na slobodu mir'
+  23. L: 'Ş̏lan 21\r\nSvako ı́ma pravo sudȩlovat́ı'  |  R: 'Član 21\r\nSvako ima pravo sudjelovati u'
+  24. L: 'Ş̏lan 22Svako, kao ş̏lan drus̏tva, ı́ma pravo na d'  |  R: 'Član 22Svako, kao član društva, ima pravo na društ'
+  25. L: 'Ş̏lan 23\r\nSvako ı́ma pravo na rad, na s'  |  R: 'Član 23\r\nSvako ima pravo na rad, na slo'
+  26. L: 'Ş̏lan 24Svako ı́ma pravo na odmor ı́ dokoĺışu, ukĺ'  |  R: 'Član 24Svako ima pravo na odmor i dokolicu, uključ'
+  27. L: 'Ş̏lan 25\r\nSvako ı́ma pravo na z̏́ıvotńı'  |  R: 'Član 25\r\nSvako ima pravo na životni mje'
+  28. L: 'Ş̏lan 26\r\nSvako ı́ma pravo na obrazovań'  |  R: 'Član 26\r\nSvako ima pravo na obrazovanje'
+  29. L: 'Ş̏lan 27\r\nSvako ı́ma pravo slobodno sud'  |  R: 'Član 27\r\nSvako ima pravo slobodno sudje'
+  30. L: 'Ş̏lan 28Svako ı́ma pravo na drus̏tveńı ı́ medu̧nar'  |  R: 'Član 28Svako ima pravo na društveni i medjunarodni'
+  31. L: 'Ş̏lan 29\r\nSvako ı́ma obveze prema zaȩdń'  |  R: 'Član 29\r\nSvako ima obveze prema zajedni'
+  32. L: 'Ş̏lan 30Ńıs̏ta se u ovoȷ́ Obznańı ne moz̏e tumaş̏́'  |  R: 'Član 30Ništa se u ovoj Obznani ne može tumačiti ka'
+HTML written to C:\Users\bulky\Projects\interslavic\udhr_bos_temp.html
+Generating PDF with Edge headless...
+PDF generated: C:\Users\bulky\Projects\interslavic\udhr_bos.pdf
+Size: 131 KB
+
+--- bul ---
+Left blocks: 92, Right blocks: 92
+Left sections: 32, Right sections: 32
+  1. L: 'Vseobš̨ proglas za pravata\r\nna ş̌ov'  |  R: 'Всеобщ проглас за правата\r\nна човек'
+  2. L: 'UvodKato vze predv́ıd, ş̌e pŕıznavaneto na dos̨oȷ́'  |  R: 'УВОДКато взе предвид, че признаването на достойнст'
+  3. L: 'Ş̌len 1Vśış̌ḱı ǩora se raž̨at svobodńı ı́ ravńı po'  |  R: 'Член 1Всички хора се раждат свободни и равни по до'
+  4. L: 'Ş̌len 2Vseḱı ş̌ovek ı́ma pravo na vśış̌ḱı prava ı́'  |  R: 'Член 2Всеки човек има право на всички права и своб'
+  5. L: 'Ş̌len 3Vseḱı ı́ma pravo na z̋ıvot, svoboda ı́ ĺış̌'  |  R: 'Член 3Всеки има право на живот, свобода и лична бе'
+  6. L: 'Ş̌len 4Ńıkoȷ́ ne tŕabva da bˋıde dˋıržan v robs̨vo'  |  R: 'Член 4Никой не трябва да бъде държан в робство или'
+  7. L: 'Ş̌len 5Ńıkoȷ́ ne tŕabva da bˋıde podlagan na ı́zte'  |  R: 'Член 5Никой не трябва да бъде подлаган на изтезани'
+  8. L: 'Ş̌len 6Vseḱı ş̌ovek, kˋıdeto ı́ da se naḿıra, ı́ma'  |  R: 'Член 6Всеки човек, където и да се намира, има прав'
+  9. L: 'Ş̌len 7Vśış̌ḱı ǩora sa ravńı pred zakona ı́ ı́mat '  |  R: 'Член 7Всички хора са равни пред закона и имат прав'
+  10. L: 'Ş̌len 8Vseḱı ş̌ovek ı́ma pravo na deȷ́s̨veno vˋızs'  |  R: 'Член 8Всеки човек има право на действено възстанов'
+  11. L: 'Ş̌len 9Ńıkoȷ́ ne tŕabva da bˋıde podlagan na proı́'  |  R: 'Член 9Никой не трябва да бъде подлаган на произвол'
+  12. L: 'Ş̌len 10Vseḱı ş̌ovek ı́ma pravo, pŕı pˋılno ravens'  |  R: 'Член 10Всеки човек има право, при пълно равенство,'
+  13. L: 'Ş̌len 11Vseḱı ş̌ovek, koȷ́to e obv́ınen v pres̨ˋıp'  |  R: 'Член 11Всеки човек, който е обвинен в престъпление'
+  14. L: 'Ş̌len 12Ńıkoȷ́ ne tŕabva da bˋıde podlagan na proı'  |  R: 'Член 12Никой не трябва да бъде подлаган на произво'
+  15. L: 'Ş̌len 13Vseḱı ş̌ovek ı́ma pravo svobodno da se pŕı'  |  R: 'Член 13Всеки човек има право свободно да се придви'
+  16. L: 'Ş̌len 14Vseḱı ş̌ovek ı́ma pravo da tˋırśı ı́ da po'  |  R: 'Член 14Всеки човек има право да търси и да получи '
+  17. L: 'Ş̌len 15Vseḱı ş̌ovek ı́ma pravo na graž̨ans̨vo.Ńık'  |  R: 'Член 15Всеки човек има право на гражданство.Никой '
+  18. L: 'Ş̌len 16Mˋıžete ı́ žeńıte, navˋırs̋ıĺı pˋılnolet́ı'  |  R: 'Член 16Мъжете и жените, навършили пълнолетие, без '
+  19. L: 'Ş̌len 17Vseḱı ş̌ovek ı́ma pravo na sobs̨venos̨, ĺı'  |  R: 'Член 17Всеки човек има право на собственост, лично'
+  20. L: 'Ş̌len 18Vseḱı ş̌ovek ı́ma pravo na svoboda na ḿısˋ'  |  R: 'Член 18Всеки човек има право на свобода на мисълта'
+  21. L: 'Ş̌len 19Vseḱı ş̌ovek ı́ma pravo na svoboda na ubež'  |  R: 'Член 19Всеки човек има право на свобода на убежден'
+  22. L: 'Ş̌len 20Vseḱı ş̌ovek ı́ma pravo na svoboda na ḿırń'  |  R: 'Член 20Всеки човек има право на свобода на мирни с'
+  23. L: 'Ş̌len 21Vseḱı ş̌ovek ı́ma pravo da uş̌as̨va v upra'  |  R: 'Член 21Всеки човек има право да участва в управлен'
+  24. L: 'Ş̌len 22Vseḱı ş̌ovek, kato ş̌len na obš̨es̨voto, ı'  |  R: 'Член 22Всеки човек, като член на обществото, има п'
+  25. L: 'Ş̌len 23Vseḱı ş̌ovek ı́ma pravo na trud, na svobod'  |  R: 'Член 23Всеки човек има право на труд, на свободен '
+  26. L: 'Ş̌len 24Vseḱı ş̌ovek ı́ma pravo na poş̋ıvka ı́ otd'  |  R: 'Член 24Всеки човек има право на почивка и отдих, в'
+  27. L: 'Ş̌len 25Vseḱı ş̌ovek ı́ma pravo na z̋ızneno ravńıš'  |  R: 'Член 25Всеки човек има право на жизнено равнище, в'
+  28. L: 'Ş̌len 26Vseḱı ş̌ovek ı́ma pravo na obrazovańıe. Ob'  |  R: 'Член 26Всеки човек има право на образование. Образ'
+  29. L: 'Ş̌len 27Vseḱı ş̌ovek ı́ma pravo svobodno da uş̌as̨'  |  R: 'Член 27Всеки човек има право свободно да участва в'
+  30. L: 'Ş̌len 28Vseḱı ş̌ovek ı́ma pravo na obš̨es̨ven ı́ m'  |  R: 'Член 28Всеки човек има право на обществен и междун'
+  31. L: 'Ş̌len 29Vseḱı ş̌ovek ı́ma zadˋılžeńıa̧ kˋım obš̨es'  |  R: 'Член 29Всеки човек има задължения към обществото, '
+  32. L: 'Ş̌len 30Ńıš̨o v toźı Proglas ne može da bˋıde tˋıl'  |  R: 'Член 30Нищо в този Проглас не може да бъде тълкува'
+HTML written to C:\Users\bulky\Projects\interslavic\udhr_bul_temp.html
+Generating PDF with Edge headless...
+PDF generated: C:\Users\bulky\Projects\interslavic\udhr_bul.pdf
+Size: 146 KB
+
+--- ces ---
+Left blocks: 76, Right blocks: 76
+Left sections: 32, Right sections: 32
+  1. L: 'Všeobeşne: proǧla:šeńı:\r\nĺıdskı:ǩ pra'  |  R: 'Všeobecné prohlášení\r\nlidských práv<'
+  2. L: 'U:vodU vȩdomı: toǧo,že uzna:ńı: pr̀z̋ırozene:'  |  R: 'ÚvodU vědomí toho,že uznání přirozené důstojno'
+  3. L: 'Ş̌la:nek 1Vs̋ıǩńı ĺıde: rod́ı: se svobodńı: a sobȩ'  |  R: 'Článek 1Všichni lidé rodí se svobodní a sobě rovní'
+  4. L: 'Ş̌la:nek 2Kaž̨ı: ma: všeǩna pra:va a všeǩnı svobod'  |  R: 'Článek 2Každý má všechna práva a všechny svobody, '
+  5. L: 'Ş̌la:nek 3Kaž̨ı: ma: pra:vo na z̋ıvot, svobodu a o'  |  R: 'Článek 3Každý má právo na život, svobodu a osobní '
+  6. L: 'Ş̌la:nek 4Ńıkdo nesmı: bı:t držen v otroştvı: nebo'  |  R: 'Článek 4Nikdo nesmí být držen v otroctví nebo nevo'
+  7. L: 'Ş̌la:nek 5Ńıkdo nesmı: bı:t muş̌en nebo podrobova:'  |  R: 'Článek 5Nikdo nesmí být mučen nebo podrobován krut'
+  8. L: 'Ş̌la:nek 6Kaž̨ı: ma: pra:vo na to, abı bıla všude '  |  R: 'Článek 6Každý má právo na to, aby byla všude uznáv'
+  9. L: 'Ş̌la:nek 7Vs̋ıǩńı ȷ́sou sı pr̀žed za:konem rovńı a'  |  R: 'Článek 7Všichni jsou si před zákonem rovni a mají '
+  10. L: 'Ş̌la:nek 8Kaž̨ı: ma: pra:vo, abı mu pr̀z̋ı:slušne:'  |  R: 'Článek 8Každý má právo, aby mu příslušné vnitrostá'
+  11. L: 'Ş̌la:nek 9Ńıkdo nesmı: bı:t sve:volńe zaş̧̌en, drž'  |  R: 'Článek 9Nikdo nesmí být svévolně zatčen, držen ve '
+  12. L: 'Ş̌la:nek 10Kaž̨ı: ma: u:plńe s̨eȷ́ne: pra:vo, abı '  |  R: 'Článek 10Každý má úplně stejné právo, aby byl spra'
+  13. L: 'Ş̌la:nek 11\r\nKaž̨ı:, kdo ȩ obvıńen z'  |  R: 'Článek 11\r\nKaždý, kdo je obviněn z t'
+  14. L: 'Ş̌la:nek 12Ńıkdo nesmı: bı:t vıs̨aven sve:volne:mu'  |  R: 'Článek 12Nikdo nesmí být vystaven svévolnému zasah'
+  15. L: 'Ş̌la:nek 13\r\nKaž̨ı: ma: pra:vo volńe'  |  R: 'Článek 13\r\nKaždý má právo volně se p'
+  16. L: 'Ş̌la:nek 14\r\nKaž̨ı: ma: pra:vo vıǧle'  |  R: 'Článek 14\r\nKaždý má právo vyhledat s'
+  17. L: 'Ş̌la:nek 15\r\nKaž̨ı: ma: pra:vo na s̨'  |  R: 'Článek 15\r\nKaždý má právo na státní'
+  18. L: 'Ş̌la:nek 16\r\nMuz̋ı a ženı, a̧kmıle d'  |  R: 'Článek 16\r\nMuži a ženy, jakmile dosá'
+  19. L: 'Ş̌la:nek 17\r\nKaž̨ı: ma: pra:vo vlas̨'  |  R: 'Článek 17\r\nKaždý má právo vlastnit m'
+  20. L: 'Ş̌la:nek 18Kaž̨ı: ma: pra:vo na svobodu mıšleńı:, '  |  R: 'Článek 18Každý má právo na svobodu myšlení, svědom'
+  21. L: 'Ş̌la:nek 19Kaž̨ı: ma: pra:vo na svobodu pr̀žesvȩdş'  |  R: 'Článek 19Každý má právo na svobodu přesvědčení a p'
+  22. L: 'Ş̌la:nek 20\r\nKaž̨e:mu ȩ zaruş̌ena sv'  |  R: 'Článek 20\r\nKaždému je zaručena svobo'
+  23. L: 'Ş̌la:nek 21\r\nKaž̨ı: ma: pra:vo, abı'  |  R: 'Článek 21\r\nKaždý má právo, aby se úč'
+  24. L: 'Ş̌la:nek 22Kaž̨ı: ş̌lovȩk ma: a̧ko ş̌len spoleş̌no'  |  R: 'Článek 22Každý člověk má jako člen společnosti prá'
+  25. L: 'Ş̌la:nek 23\r\nKaž̨ı: ma: pra:vo na pr'  |  R: 'Článek 23\r\nKaždý má právo na práci,'
+  26. L: 'Ş̌la:nek 24Kaž̨ı: ma: pra:vo na odpoş̋ınek a na zo'  |  R: 'Článek 24Každý má právo na odpočinek a na zotavení'
+  27. L: 'Ş̌la:nek 25\r\nKaž̨ı: ma: pra:vo na ta'  |  R: 'Článek 25\r\nKaždý má právo na takovou'
+  28. L: 'Ş̌la:nek 26\r\nKaž̨ı: ma: pra:vo na vź'  |  R: 'Článek 26\r\nKaždý má právo na vzdělán'
+  29. L: 'Ş̌la:nek 27\r\nKaž̨ı: ma: pra:vo svobo'  |  R: 'Článek 27\r\nKaždý má právo svobodně s'
+  30. L: 'Ş̌la:nek 28Kaž̨ı: ma: pra:vo na to, abı vla:dl tak'  |  R: 'Článek 28Každý má právo na to, aby vládl takový sp'
+  31. L: 'Ş̌la:nek 29\r\nKaž̨ı: ma: povınnoś̨ı v'  |  R: 'Článek 29\r\nKaždý má povinnosti vůči'
+  32. L: 'Ş̌la:nek 30Ńış v tomto proǧla:šeńı: nemu:že bı:t v'  |  R: 'Článek 30Nic v tomto prohlášení nemůže být vykládá'
+HTML written to C:\Users\bulky\Projects\interslavic\udhr_ces_temp.html
+Generating PDF with Edge headless...
+PDF generated: C:\Users\bulky\Projects\interslavic\udhr_ces.pdf
+Size: 149 KB
+
+--- chu ---
+Left blocks: 74, Right blocks: 74
+Left sections: 32, Right sections: 32
+  1. L: 'Vsẽ̀óbs~̨aẽ oglas̋éńıȩ práv\r\nş̋e'  |  R: 'Всѧ̀ѻ́бщаѧ оглаше́ніе пра́въ\r\nчє'
+  2. L: 'Pŕéd̾slov́ıȩPońéz̋e pŕıznáńıȩ dos̨óı́ns̨va, pŕ'  |  R: 'Пре́д̾словіеПоне́же призна́ніе досто́инства, при́с'
+  3. L: 'Ş̌ĺén 1.Vśı̀ ĺúd́ı raž̨áu̧şẽ svobódńı ı́ rávń'  |  R: 'Чле́нъ 1.Всѝ лю́ди ражда́ютсѧ свобо́дни и҆ ра́вни'
+  4. L: 'Ş̌ĺén 2.Ḱı́ȷ́ž̨o ş̋elov́ék obladát́ı ı́́mat́ vś'  |  R: 'Чле́нъ 2.Кі́йждо чєловѣ́къ ѻ҆блада́ти и҆́мать всѣ́'
+  5. L: 'Ş̌ĺén 3.Ḱı́ȷ́ž̨o ş̋elov́ék ı́́mat́ právo na z̋ı'  |  R: 'Чле́нъ 3.Кі́йждо чєловѣ́къ и҆́мать пра́во на жи́зн'
+  6. L: 'Ş̌ĺén 4.Ńıktóz̋e ńe dólz̋en sod́eržát́ısẽ v ra'  |  R: 'Чле́нъ 4.Никто́же не до́лженъ содержа́тисѧ въ рабо'
+  7. L: 'Ş̌ĺén 5.Ńıktóz̋e ńe dólz̋en podv́ergát́ısẽ mú'  |  R: 'Чле́нъ 5.Никто́же не до́лженъ подверга́тисѧ мѹ́кам'
+  8. L: 'Ş̌ĺén 6.Ḱı́ȷ́ž̨o ş̋elov́ék, ı́d́éz̋e bı ńı naǩo'  |  R: 'Чле́нъ 6.Кі́йждо чєловѣ́къ, и҆дѣ́же бы ни нахо́дил'
+  9. L: 'Ş̌ĺén 7.Vśı ĺúd́ı rávńı sút́ pŕed̾ zakónom ı́'  |  R: 'Чле́нъ 7.Всѝ лю́ди ра́вни сѹ́ть пред̾ зако́номъ и҆'
+  10. L: 'Ş̌ĺén 8.Ḱı́ȷ́ž̨o ş̋elov́ék ı́́mat́ právo na d́e'  |  R: 'Чле́нъ 8.Кі́йждо чєловѣ́къ и҆́мать пра́во на дѣ́йс'
+  11. L: 'Ş̌ĺén 9.Ńıktóz̋e ńe móz̋et bı́t́ı podv́erz̋én '  |  R: 'Чле́нъ 9.Никто́же не мо́жетъ бы́ти подверже́нъ про'
+  12. L: 'Ş̌ĺén 10.Ḱı́ȷ́ž̨o ş̋elov́ék, dlẽ opŕed́eĺéńıẽ ȩ'  |  R: 'Чле́нъ 10.Кі́йждо чєловѣ́къ, длѧ ѡ҆предѣле́нїѧ є҆г'
+  13. L: 'Ş̌ĺén 11.\r\nḰı́ȷ́ž̨o ş̋elov́ék, obĺ'  |  R: 'Чле́нъ 11.\r\nКі́йждо чєловѣ́къ, ѡ҆бли'
+  14. L: 'Ş̌ĺén 12.Ńıktóz̋e ńe móz̋et podv́ergát́ısẽ pro'  |  R: 'Чле́нъ 12.Никто́же не мо́жетъ подверга́тисѧ произв'
+  15. L: 'Ş̌ĺén 13.\r\nḰı́ȷ́ž̨o ş̋elov́ék ı́́mat́'  |  R: 'Чле́нъ 13.\r\nКі́йждо чєловѣ́къ и҆́мать п'
+  16. L: 'Ş̌ĺén 14.\r\nḰı́ȷ́ž̨o ş̋elov́ék ı́́mat́'  |  R: 'Чле́нъ 14.\r\nКі́йждо чєловѣ́къ и҆́мать п'
+  17. L: 'Ş̌ĺén 15.\r\nḰı́ȷ́ž̨o ş̋elov́ék ı́́mat́'  |  R: 'Чле́нъ 15.\r\nКі́йждо чєловѣ́къ и҆́мать п'
+  18. L: 'Ş̌ĺén 16.\r\nMuz̋ı ı́ z̋enı̀, doś̨ı́gs̋ı'  |  R: 'Чле́нъ 16.\r\nМѹжѝ и҆ жєны̀, дости́гшїи с'
+  19. L: 'Ş̌ĺén 17.\r\nḰı́ȷ́ž̨o ş̋elov́ék ı́́mat́'  |  R: 'Чле́нъ 17.\r\nКі́йждо чєловѣ́къ и҆́мать п'
+  20. L: 'Ş̌ĺén 18.Ḱı́ȷ́ž̨o ş̋elov́ék ı́́mat́ právo na sv'  |  R: 'Чле́нъ 18.Кі́йждо чєловѣ́къ и҆́мать пра́во на своб'
+  21. L: 'Ş̌ĺén 19.Ḱı́ȷ́ž̨o ş̋elov́ék ı́́mat́ právo na sv'  |  R: 'Чле́нъ 19.Кі́йждо чєловѣ́къ и҆́мать пра́во на своб'
+  22. L: 'Ş̌ĺén 20.\r\nḰı́ȷ́ž̨o ş̋elov́ék ı́́mat́'  |  R: 'Чле́нъ 20.\r\nКі́йждо чєловѣ́къ и҆́мать п'
+  23. L: 'Ş̌ĺén 21.\r\nḰı́ȷ́ž̨o ş̋elov́ék ı́́mat́'  |  R: 'Чле́нъ 21.\r\nКі́йждо чєловѣ́къ и҆́мать п'
+  24. L: 'Ş̌ĺén 22.Ḱı́ȷ́ž̨o ş̋elov́ék, á̧ko ş̌ĺén óbs~̨'  |  R: 'Чле́нъ 22.Кі́йждо чєловѣ́къ, ꙗ҆́кѡ чле́нъ ѻ҆́бщест'
+  25. L: 'Ş̌ĺén 23.\r\nḰı́ȷ́ž̨o ş̋elov́ék ı́́mat́'  |  R: 'Чле́нъ 23.\r\nКі́йждо чєловѣ́къ и҆́мать п'
+  26. L: 'Ş̌ĺén 24.Ḱı́ȷ́ž̨o ş̋elov́ék ı́́mat́ právo na ot'  |  R: 'Чле́нъ 24.Кі́йждо чєловѣ́къ и҆́мать пра́во на ѿдых'
+  27. L: 'Ş̌ĺén 25.\r\nḰı́ȷ́ž̨o ş̋elov́ék ı́́mat́'  |  R: 'Чле́нъ 25.\r\nКі́йждо чєловѣ́къ и҆́мать п'
+  28. L: 'Ş̌ĺén 26.\r\nḰı́ȷ́ž̨o ş̋elov́ék ı́́mat́'  |  R: 'Чле́нъ 26.\r\nКі́йждо чєловѣ́къ и҆́мать п'
+  29. L: 'Ş̌ĺén 27.\r\nḰı́ȷ́ž̨o ş̋elov́ék ı́́mat́'  |  R: 'Чле́нъ 27.\r\nКі́йждо чєловѣ́къ и҆́мать п'
+  30. L: 'Ş̌ĺén 28.Ḱı́ȷ́ž̨o ş̋elov́ék ı́́mat́ právo na ob'  |  R: 'Чле́нъ 28.Кі́йждо чєловѣ́къ и҆́мать пра́во на ѻ҆бщ'
+  31. L: 'Ş̌ĺén 29.\r\nḰı́ȷ́ž̨o ş̋elov́ék ı́́mat́'  |  R: 'Чле́нъ 29.\r\nКі́йждо чєловѣ́къ и҆́мать ѻ'
+  32. L: 'Ş̌ĺén 30.Ńış̌tóz̋e v nas̨oẽ́s~̨́eȷ́ oglas̋éńıı́'  |  R: 'Чле́нъ 30.Ничто́же въ настоѧ́щей оглаше́ніи не мо́'
+HTML written to C:\Users\bulky\Projects\interslavic\udhr_chu_temp.html
+Generating PDF with Edge headless...
+PDF generated: C:\Users\bulky\Projects\interslavic\udhr_chu.pdf
+Size: 192 KB
+
+--- cnr ---
+Left blocks: 43, Right blocks: 43
+Left sections: 2, Right sections: 2
+  1. L: 'Opş̋a obznana o ĺudsḱım\r\nprav́ıma<p'  |  R: 'Opća obznana o ljudskim\r\npravima<p'
+  2. L: 'UvodPos̏to ȩ pŕıznavańe uroz̧̋enog dos̨oa̧ns̨va ı́'  |  R: 'UvodPošto je priznavanje urođenog dostojanstva i j'
+Section count 2/2 != expected 32, using block-level pairing.
+HTML written to C:\Users\bulky\Projects\interslavic\udhr_cnr_temp.html
+Generating PDF with Edge headless...
+PDF generated: C:\Users\bulky\Projects\interslavic\udhr_cnr.pdf
+Size: 122 KB
+
+--- hrv ---
+Left blocks: 41, Right blocks: 41
+Left sections: 2, Right sections: 2
+  1. L: 'Opş̋a obznana o prav́ıma\r\nş̏ovȩka'  |  R: 'Opća obznana o pravima\r\nčovjekaI'
+  2. L: 'UvodBuduş̋ı da su pŕıznavańe uroz̧̋enog dos̨oa̧ns̨'  |  R: 'UvodBudući da su priznavanje urođenog dostojanstva'
+Section count 2/2 != expected 32, using block-level pairing.
+HTML written to C:\Users\bulky\Projects\interslavic\udhr_hrv_temp.html
+Generating PDF with Edge headless...
+PDF generated: C:\Users\bulky\Projects\interslavic\udhr_hrv.pdf
+Size: 121 KB
+
+--- isl ---
+Left blocks: 75, Right blocks: 75
+Left sections: 32, Right sections: 32
+  1. L: 'Vseobş̌a pov́es̨ prav ş̌lov́ekaÍzvo'  |  R: 'Vseobča pověst prav člověkaIzvor: s'
+  2. L: 'PredslovȩPŕıńımau̧ş̋ı v uvageńe, že pŕıznańe dos̨o'  |  R: 'PredslovjePrinimajuči v uvagenje, že priznanje dos'
+  3. L: 'Ş̌lenok 1.Vśı ĺud́ı rodẽt sẽ svobodńı ı́ rŭaŭvńı v'  |  R: 'Členok 1.Vsi ljudi rodęt sę svobodni i råvni v dos'
+  4. L: 'Ş̌lenok 2.Vsakı ş̌lov́ek ı́ma pravo na vsa prava ı'  |  R: 'Členok 2.Vsaky člověk ima pravo na vsa prava i svo'
+  5. L: 'Ş̌lenok 3.Vsakı ş̌lov́ek ı́ma pravo na z̋ıvot, na '  |  R: 'Členok 3.Vsaky člověk ima pravo na život, na svobo'
+  6. L: 'Ş̌lenok 4.Ńıkto ne može držat́ı se v rabs̨v́e ı́ĺı'  |  R: 'Členok 4.Nikto ne može držati se v rabstvě ili pod'
+  7. L: 'Ş̌lenok 5.Ńıkto ne može podvrgnut́ı se muş̌eńu ı́ĺ'  |  R: 'Členok 5.Nikto ne može podvrgnuti se mučenju ili ž'
+  8. L: 'Ş̌lenok 6.Vsakı ş̌lov́ek, kde bı se naǩod́ıl, ı́ma'  |  R: 'Členok 6.Vsaky člověk, kde by se nahodil, ima prav'
+  9. L: 'Ş̌lenok 7.Vśı ĺud́ı rovńı sut pered zakn̆m ı́ ı́ma'  |  R: 'Členok 7.Vsi ljudi rovni sut pered zakonom i imaju'
+  10. L: 'Ş̌lenok 8.Vsakı ş̌lov́ek ı́ma pravo na deȷ́s̨v́ıte'  |  R: 'Členok 8.Vsaky člověk ima pravo na dejstvitelno vy'
+  11. L: 'Ş̌lenok 9.Ńıkto ne može podvrgnut́ı se samovolnomu'  |  R: 'Členok 9.Nikto ne može podvrgnuti se samovolnomu p'
+  12. L: 'Ş̌lenok 10.Vsakı ş̌lov́ek, dla opredeleńa ȩǩo prav'  |  R: 'Členok 10.Vsaky člověk, dla opredelenja jeho prav '
+  13. L: 'Ş̌lenok 11.\r\nVsakı ş̌lov́ek, obv́ınaȩmı'  |  R: 'Členok 11.\r\nVsaky člověk, obvinajemy v'
+  14. L: 'Ş̌lenok 12.Ńıkto ne može podvrgnut́ı se samovolnom'  |  R: 'Členok 12.Nikto ne može podvrgnuti se samovolnomu '
+  15. L: 'Ş̌lenok 13.\r\nVsakı ş̌lov́ek ı́ma pravo'  |  R: 'Členok 13.\r\nVsaky člověk ima pravo svob'
+  16. L: 'Ş̌lenok 14.\r\nVsakı ş̌lov́ek ı́ma pravo'  |  R: 'Členok 14.\r\nVsaky člověk ima pravo iska'
+  17. L: 'Ş̌lenok 15.\r\nVsakı ş̌lov́ek ı́ma pravo'  |  R: 'Členok 15.\r\nVsaky člověk ima pravo na g'
+  18. L: 'Ş̌lenok 16.\r\nMuz̋ı ı́ ženı, doś̨ıgĺı zr'  |  R: 'Členok 16.\r\nMuži i ženy, dostigli zrelo'
+  19. L: 'Ş̌lenok 17.\r\nVsakı ş̌lov́ek ı́ma pravo'  |  R: 'Členok 17.\r\nVsaky člověk ima pravo obla'
+  20. L: 'Ş̌lenok 18.Vsakı ş̌lov́ek ı́ma pravo na svobodu mı'  |  R: 'Členok 18.Vsaky člověk ima pravo na svobodu mysli,'
+  21. L: 'Ş̌lenok 19.Vsakı ş̌lov́ek ı́ma pravo na svobodu ub'  |  R: 'Členok 19.Vsaky člověk ima pravo na svobodu ubeđen'
+  22. L: 'Ş̌lenok 20.\r\nVsakı ş̌lov́ek ı́ma pravo'  |  R: 'Členok 20.\r\nVsaky člověk ima pravo na s'
+  23. L: 'Ş̌lenok 21.\r\nVsakı ş̌lov́ek ı́ma pravo'  |  R: 'Členok 21.\r\nVsaky člověk ima pravo učes'
+  24. L: 'Ş̌lenok 22.Vsakı ş̌lov́ek, kak ş̌len obş̌es̨va, ı́'  |  R: 'Členok 22.Vsaky člověk, kak člen občestva, ima pra'
+  25. L: 'Ş̌lenok 23.\r\nVsakı ş̌lov́ek ı́ma pravo'  |  R: 'Členok 23.\r\nVsaky člověk ima pravo na r'
+  26. L: 'Ş̌lenok 24.Vsakı ş̌lov́ek ı́ma pravo na oddıǩ ı́ d'  |  R: 'Členok 24.Vsaky člověk ima pravo na oddyh i dosug,'
+  27. L: 'Ş̌lenok 25.\r\nVsakı ş̌lov́ek ı́ma pravo'  |  R: 'Členok 25.\r\nVsaky člověk ima pravo na t'
+  28. L: 'Ş̌lenok 26.\r\nVsakı ş̌lov́ek ı́ma pravo'  |  R: 'Členok 26.\r\nVsaky člověk ima pravo na o'
+  29. L: 'Ş̌lenok 27.\r\nVsakı ş̌lov́ek ı́ma pravo'  |  R: 'Členok 27.\r\nVsaky člověk ima pravo svob'
+  30. L: 'Ş̌lenok 28.Vsakı ş̌lov́ek ı́ma pravo na obş̌es̨ven'  |  R: 'Členok 28.Vsaky člověk ima pravo na občestvenny i '
+  31. L: 'Ş̌lenok 29.\r\nVsakı ş̌lov́ek ı́ma obezan'  |  R: 'Členok 29.\r\nVsaky člověk ima obezanosti'
+  32. L: 'Ş̌lenok 30.Ńış̌to v teȷ́ Pov́eś̨ı ne može bıt́ı ı́'  |  R: 'Členok 30.Ničto v tej Pověsti ne može byti izložen'
+HTML written to C:\Users\bulky\Projects\interslavic\udhr_isl_temp.html
+Generating PDF with Edge headless...
+PDF generated: C:\Users\bulky\Projects\interslavic\udhr_isl.pdf
+Size: 143 KB
+
+--- mkd ---
+Left blocks: 74, Right blocks: 74
+Left sections: 32, Right sections: 32
+  1. L: 'Vseopš̨ proglas za ş̌ovekov́ıte\r\npra'  |  R: 'Всеопшт проглас за\r\nчовековите прав'
+  2. L: 'UvodSo ogled na pŕıznavańeto na vrodenoto dos̨oı́n'  |  R: 'УводСо оглед на признавањето на вроденото достоинс'
+  3. L: 'Ş̌len 1Śıte ş̌oveş̌ḱı suš̨es̨va se raǵaat slobodńı'  |  R: 'Член 1Сите човечки суштества се раѓаат слободни и '
+  4. L: 'Ş̌len 2Śıte prava ı́ slobod́ı navedeńı vo ovaa Pro'  |  R: 'Член 2Сите права и слободи наведени во оваа Прогла'
+  5. L: 'Ş̌len 3Sekoȷ́ ı́ma pravo na z̋ıvot, sloboda ı́ bez'  |  R: 'Член 3Секој има право на живот, слобода и безбедно'
+  6. L: 'Ş̌len 4Ńıkoȷ́ ne smee da b́ıde držano vo rops̨vo ı'  |  R: 'Член 4Никој не смее да биде држано во ропство или '
+  7. L: 'Ş̌len 5Ńıkoȷ́ ne smee da b́ıde podložen na maş̌eńe'  |  R: 'Член 5Никој не смее да биде подложен на мачење или'
+  8. L: 'Ş̌len 6Sekoȷ́ ı́ma pravo sekade da b́ıde pŕıznaen '  |  R: 'Член 6Секој има право секаде да биде признаен како'
+  9. L: 'Ş̌len 7Śıte se ednakv́ı pred zakn̆t ı́ ı́maat prav'  |  R: 'Член 7Сите се еднакви пред законот и имаат право, '
+  10. L: 'Ş̌len 8Sekoȷ́ ı́ma pravo na delotvorna pravna zaš̨'  |  R: 'Член 8Секој има право на делотворна правна заштита'
+  11. L: 'Ş̌len 9Ńıkoȷ́ ne smee da b́ıde podložen na proı́zv'  |  R: 'Член 9Никој не смее да биде подложен на произволно'
+  12. L: 'Ş̌len 10Sekoȷ́ ı́ma potpolno ednakvo pravo na prav'  |  R: 'Член 10Секој има потполно еднакво право на правичн'
+  13. L: 'Ş̌len 11\r\nSekoȷ́ obv́ınet za kŕıv́ış'  |  R: 'Член 11\r\nСекој обвинет за кривично д'
+  14. L: 'Ş̌len 12Ńıkoȷ́ ne smee da b́ıde ı́zložen na proı́z'  |  R: 'Член 12Никој не смее да биде изложен на произволно'
+  15. L: 'Ş̌len 13\r\nSekoȷ́ ı́ma pravo na slobo'  |  R: 'Член 13\r\nСекој има право на слобода'
+  16. L: 'Ş̌len 14\r\nSekoȷ́ ı́ma pravo da bara'  |  R: 'Член 14\r\nСекој има право да бара и д'
+  17. L: 'Ş̌len 15\r\nSekoȷ́ ı́ma pravo na držav'  |  R: 'Член 15\r\nСекој има право на државјан'
+  18. L: 'Ş̌len 16\r\nPolnoletńıte maz̋ı ı́ žeńı'  |  R: 'Член 16\r\nПолнолетните мажи и жени, б'
+  19. L: 'Ş̌len 17\r\nSekoȷ́ ı́ma pravo da posed'  |  R: 'Член 17\r\nСекој има право да поседува'
+  20. L: 'Ş̌len 18Sekoȷ́ ı́ma pravo na sloboda na ḿıslata, s'  |  R: 'Член 18Секој има право на слобода на мислата, сове'
+  21. L: 'Ş̌len 19Sekoȷ́ ı́ma pravo na sloboda na ḿısleńe ı́'  |  R: 'Член 19Секој има право на слобода на мислење и изр'
+  22. L: 'Ş̌len 20\r\nSekoȷ́ ı́ma pravo na slobo'  |  R: 'Член 20\r\nСекој има право на слобода'
+  23. L: 'Ş̌len 21\r\nSekoȷ́ ı́ma pravo da uş̌es'  |  R: 'Член 21\r\nСекој има право да учествув'
+  24. L: 'Ş̌len 22Sekoȷ́, kako ş̌len na opš̨es̨voto, ı́ma pr'  |  R: 'Член 22Секој, како член на општеството, има право '
+  25. L: 'Ş̌len 23\r\nSekoȷ́ ı́ma pravo na rabot'  |  R: 'Член 23\r\nСекој има право на работа,'
+  26. L: 'Ş̌len 24Sekoȷ́ ı́ma pravo na odmor ı́ slobodno vre'  |  R: 'Член 24Секој има право на одмор и слободно време, '
+  27. L: 'Ş̌len 25\r\nSekoȷ́ ı́ma pravo na z̋ıvo'  |  R: 'Член 25\r\nСекој има право на животен'
+  28. L: 'Ş̌len 26\r\nSekoȷ́ ı́ma pravo na obraz'  |  R: 'Член 26\r\nСекој има право на образова'
+  29. L: 'Ş̌len 27\r\nSekoȷ́ ı́ma pravo slobodno'  |  R: 'Член 27\r\nСекој има право слободно да'
+  30. L: 'Ş̌len 28Sekoȷ́ ı́ma pravo na opš̨es̨ven ı́ meǵunar'  |  R: 'Член 28Секој има право на општествен и меѓународен'
+  31. L: 'Ş̌len 29\r\nSekoȷ́ ı́ma dolžnoś̨ı kon'  |  R: 'Член 29\r\nСекој има должности кон зае'
+  32. L: 'Ş̌len 30Ńıedna odredba od ovaa Proglas ne može da '  |  R: 'Член 30Ниедна одредба од оваа Проглас не може да с'
+HTML written to C:\Users\bulky\Projects\interslavic\udhr_mkd_temp.html
+Generating PDF with Edge headless...
+PDF generated: C:\Users\bulky\Projects\interslavic\udhr_mkd.pdf
+Size: 158 KB
+
+--- pol ---
+Left blocks: 64, Right blocks: 64
+Left sections: 32, Right sections: 32
+  1. L: 'Povs̏eǩne Ogl̀os̏eńe Prav\r\nŞ̏l̀ovȩka</h1'  |  R: 'Powszechne Ogłoszenie Praw\r\nCzłowi'
+  2. L: 'Vs̨ẽpZvaz̏ıvs̏ı, z̏e uznańe pz̏ıroz̧oneȷ́ godnos̋ş'  |  R: 'WstępZważywszy, że uznanie przyrodzonej godności o'
+  3. L: 'Us̨ẽp 1Vs̏ısşı luz̧̋e roz̧ã s̋ẽ volńı ı́ ruvńı v s'  |  R: 'Ustęp 1Wszyscy ludzie rodzą się wolni i równi w sw'
+  4. L: 'Us̨ẽp 2Kaz̏dı ş̏l̀ovȩk ȩs̨ upravńonı do koz̏ıs̨ańa'  |  R: 'Ustęp 2Każdy człowiek jest uprawniony do korzystan'
+  5. L: 'Us̨ẽp 3Kaz̏dı ş̏l̀ovȩk ma pravo do z̏ık̋a, volnos̋'  |  R: 'Ustęp 3Każdy człowiek ma prawo do życia, wolności '
+  6. L: 'Us̨ẽp 4Ńıkt ńe moz̏e pozos̨avaş̋ v s̨ańe ńevolńışt'  |  R: 'Ustęp 4Nikt nie może pozostawać w stanie niewolnic'
+  7. L: 'Us̨ẽp 5Ńıkt ńe moz̏e bış̋ poddanı mẽkom lub okrutn'  |  R: 'Ustęp 5Nikt nie może być poddany mękom lub okrutne'
+  8. L: 'Us̨ẽp 6Kaz̏dı ş̏l̀ovȩk ma pravo do tego, bı vs̏ẽz̧'  |  R: 'Ustęp 6Każdy człowiek ma prawo do tego, by wszędzi'
+  9. L: 'Us̨ẽp 7Vs̏ısşı sã ruvńı vobeş prava ı́ sã upravńeń'  |  R: 'Ustęp 7Wszyscy są równi wobec prawa i są uprawnien'
+  10. L: 'Us̨ẽp 8Kaz̏dı ş̏l̀ovȩk ma pravo do skuteş̏nego odv'  |  R: 'Ustęp 8Każdy człowiek ma prawo do skutecznego odwo'
+  11. L: 'Us̨ẽp 9Ńıkt ńe moz̏e bış̋ poddanı samovolnemu zatz'  |  R: 'Ustęp 9Nikt nie może być poddany samowolnemu zatrz'
+  12. L: 'Us̨ẽp 10Kaz̏dı ş̏l̀ovȩk ma na varunkaǩ şal̀kov́ıte'  |  R: 'Ustęp 10Każdy człowiek ma na warunkach całkowitej '
+  13. L: 'Us̨ẽp 11\r\nKaz̏dı ş̏l̀ovȩk oskarz̏onı o'  |  R: 'Ustęp 11\r\nKażdy człowiek oskarżony o po'
+  14. L: 'Us̨ẽp 12Ńıkt ńe moz̏e bış̋ poddanı samovolnemu vkr'  |  R: 'Ustęp 12Nikt nie może być poddany samowolnemu wkra'
+  15. L: 'Us̨ẽp 13\r\nKaz̏dı ş̏l̀ovȩk ma pravo svob'  |  R: 'Ustęp 13\r\nKażdy człowiek ma prawo swobo'
+  16. L: 'Us̨ẽp 14\r\nKaz̏dı ş̏l̀ovȩk v raz̋e pz̏es'  |  R: 'Ustęp 14\r\nKażdy człowiek w razie prześl'
+  17. L: 'Us̨ẽp 15\r\nKaz̏dı ş̏l̀ovȩk ma pravo do p'  |  R: 'Ustęp 15\r\nKażdy człowiek ma prawo do po'
+  18. L: 'Us̨ẽp 16\r\nMẽz̏ş̏ız̋ńı ı́ kobȩtı, bez vz'  |  R: 'Ustęp 16\r\nMężczyźni i kobiety, bez wzgl'
+  19. L: 'Us̨ẽp 17\r\nKaz̏dı ş̏l̀ovȩk ma pravo do p'  |  R: 'Ustęp 17\r\nKażdy człowiek ma prawo do po'
+  20. L: 'Us̨ẽp 18Kaz̏dı ş̏l̀ovȩk ma pravo do volnos̋ş́ı mıs'  |  R: 'Ustęp 18Każdy człowiek ma prawo do wolności myśli,'
+  21. L: 'Us̨ẽp 19Kaz̏dı ş̏l̀ovȩk ma pravo do volnos̋ş́ı pog'  |  R: 'Ustęp 19Każdy człowiek ma prawo do wolności pogląd'
+  22. L: 'Us̨ẽp 20\r\nKaz̏dı ş̏l̀ovȩk ma pravo do s'  |  R: 'Ustęp 20\r\nKażdy człowiek ma prawo do sw'
+  23. L: 'Us̨ẽp 21\r\nKaz̏dı ş̏l̀ovȩk ma pravo do u'  |  R: 'Ustęp 21\r\nKażdy człowiek ma prawo do uc'
+  24. L: 'Us̨ẽp 22Kaz̏dı ş̏l̀ovȩk, a̧ko ş̏l̀onek spol̀eş̏eńs'  |  R: 'Ustęp 22Każdy człowiek, jako członek społeczeństwa'
+  25. L: 'Us̨ẽp 23\r\nKaz̏dı ş̏l̀ovȩk ma pravo do p'  |  R: 'Ustęp 23\r\nKażdy człowiek ma prawo do pr'
+  26. L: 'Us̨ẽp 24Kaz̏dı ş̏l̀ovȩk ma pravo do odpoş̏ınku ı́ '  |  R: 'Ustęp 24Każdy człowiek ma prawo do odpoczynku i cz'
+  27. L: 'Us̨ẽp 25\r\nKaz̏dı ş̏l̀ovȩk ma pravo do s'  |  R: 'Ustęp 25\r\nKażdy człowiek ma prawo do st'
+  28. L: 'Us̨ẽp 26\r\nKaz̏dı ş̏l̀ovȩk ma pravo do n'  |  R: 'Ustęp 26\r\nKażdy człowiek ma prawo do na'
+  29. L: 'Us̨ẽp 27\r\nKaz̏dı ş̏l̀ovȩk ma pravo do s'  |  R: 'Ustęp 27\r\nKażdy człowiek ma prawo do sw'
+  30. L: 'Us̨ẽp 28Kaz̏dı ş̏l̀ovȩk ȩs̨ upravńonı do takȩgo po'  |  R: 'Ustęp 28Każdy człowiek jest uprawniony do takiego '
+  31. L: 'Us̨ẽp 29\r\nKaz̏dı ş̏l̀ovȩk ma obovã̧zḱı'  |  R: 'Ustęp 29\r\nKażdy człowiek ma obowiązki w'
+  32. L: 'Us̨ẽp 30Z̏adne z pos̨anovȩń ńıńeȷ́s̏ego Ogl̀os̏eńa'  |  R: 'Ustęp 30Żadne z postanowień niniejszego Ogłoszenia'
+HTML written to C:\Users\bulky\Projects\interslavic\udhr_pol_temp.html
+Generating PDF with Edge headless...
+PDF generated: C:\Users\bulky\Projects\interslavic\udhr_pol.pdf
+Size: 141 KB
+
+--- rus ---
+Left blocks: 73, Right blocks: 73
+Left sections: 32, Right sections: 32
+  1. L: 'Vśeobs̋ȩȩ pravoglaśıȩ prav\r\nş̋ȩlov́e'  |  R: 'Всеобщее правогласие прав\r\nчеловека<'
+  2. L: 'Pŕedslov́ıȩPŕıńımaa̧ vo vńımańıȩ, ş̋to pŕıznańıȩ d'  |  R: 'ПРЕДСЛОВИЕПринимая во внимание, что признание дост'
+  3. L: 'S̨at́a̧ 1Vśe ĺud́ı rož̨au̧ş́a svobodnıḿı ı́ ravnıḿ'  |  R: 'Статья 1Все люди рождаются свободными и равными в '
+  4. L: 'S̨at́a̧ 2Kaž̨ıȷ́ ş̋ȩlov́ek dolz̋en obladat́ vśeḿı '  |  R: 'Статья 2Каждый человек должен обладать всеми права'
+  5. L: 'S̨at́a̧ 3Kaž̨ıȷ́ ş̋ȩlov́ek ı́ḿeȩt pravo na z̋ızń, '  |  R: 'Статья 3Каждый человек имеет право на жизнь, на св'
+  6. L: 'S̨at́a̧ 4Ńıkto ńe dolz̋en sod́eržaş́a v rabs̨v́e ı'  |  R: 'Статья 4Никто не должен содержаться в рабстве или '
+  7. L: 'S̨at́a̧ 5Ńıkto ńe dolz̋en podv́ergaş́a pıtkam ı́ĺı'  |  R: 'Статья 5Никто не должен подвергаться пыткам или же'
+  8. L: 'S̨at́a̧ 6Kaž̨ıȷ́ ş̋ȩlov́ek, gd́e bı on ńı naǩod́ıl'  |  R: 'Статья 6Каждый человек, где бы он ни находился, им'
+  9. L: 'S̨at́a̧ 7Vśe ĺud́ı ravnı ṕeŕed zakn̆m ı́ ı́ḿeu̧t p'  |  R: 'Статья 7Все люди равны перед законом и имеют право'
+  10. L: 'S̨at́a̧ 8Kaž̨ıȷ́ ş̋ȩlov́ek ı́ḿeȩt pravo na d́eȷ́s̨'  |  R: 'Статья 8Каждый человек имеет право на действенное '
+  11. L: 'S̨at́a̧ 9Ńıkto ńe moz̋et bıt́ podv́ergnut proı́zvo'  |  R: 'Статья 9Никто не может быть подвергнут произвольно'
+  12. L: 'S̨at́a̧ 10Kaž̨ıȷ́ ş̋ȩlov́ek, dĺa opŕed́eĺeńıa̧ ȩgo'  |  R: 'Статья 10Каждый человек, для определения его прав '
+  13. L: 'S̨at́a̧ 11\r\nKaž̨ıȷ́ ş̋ȩlov́ek, obv́ıńaȩmıȷ́ v sov́'  |  R: 'Статья 11\r\nКаждый человек, обвиняемый в совершении'
+  14. L: 'S̨at́a̧ 12Ńıkto ńe moz̋et podv́ergaş́a proı́zvoĺno'  |  R: 'Статья 12Никто не может подвергаться произвольному'
+  15. L: 'S̨at́a̧ 13\r\nKaž̨ıȷ́ ş̋ȩlov́ek ı́ḿeȩt pravo svobodn'  |  R: 'Статья 13\r\nКаждый человек имеет право свободно пер'
+  16. L: 'S̨at́a̧ 14\r\nKaž̨ıȷ́ ş̋ȩlov́ek ı́ḿeȩt pravo ı́skat́'  |  R: 'Статья 14\r\nКаждый человек имеет право искать убежи'
+  17. L: 'S̨at́a̧ 15\r\nKaž̨ıȷ́ ş̋ȩlov́ek ı́ḿeȩt pravo na graž'  |  R: 'Статья 15\r\nКаждый человек имеет право на гражданст'
+  18. L: 'S̨at́a̧ 16\r\nMužş̋ını ı́ z̋ens̋ını, doś̨ıgs̋ıȩ sov́'  |  R: 'Статья 16\r\nМужчины и женщины, достигшие совершенно'
+  19. L: 'S̨at́a̧ 17\r\nKaž̨ıȷ́ ş̋ȩlov́ek ı́ḿeȩt pravo vlad́et'  |  R: 'Статья 17\r\nКаждый человек имеет право владеть имущ'
+  20. L: 'S̨at́a̧ 18Kaž̨ıȷ́ ş̋ȩlov́ek ı́ḿeȩt pravo na svobod'  |  R: 'Статья 18Каждый человек имеет право на свободу мыс'
+  21. L: 'S̨at́a̧ 19Kaž̨ıȷ́ ş̋ȩlov́ek ı́ḿeȩt pravo na svobod'  |  R: 'Статья 19Каждый человек имеет право на свободу убе'
+  22. L: 'S̨at́a̧ 20\r\nKaž̨ıȷ́ ş̋ȩlov́ek ı́ḿeȩt pravo na svob'  |  R: 'Статья 20\r\nКаждый человек имеет право на свободу м'
+  23. L: 'S̨at́a̧ 21\r\nKaž̨ıȷ́ ş̋ȩlov́ek ı́ḿeȩt pravo pŕıńıma'  |  R: 'Статья 21\r\nКаждый человек имеет право принимать уч'
+  24. L: 'S̨at́a̧ 22Kaž̨ıȷ́ ş̋ȩlov́ek, kak ş̋ĺen obs̋ȩs̨va, '  |  R: 'Статья 22Каждый человек, как член общества, имеет '
+  25. L: 'S̨at́a̧ 23\r\nKaž̨ıȷ́ ş̋ȩlov́ek ı́ḿeȩt pravo na trud'  |  R: 'Статья 23\r\nКаждый человек имеет право на труд, на '
+  26. L: 'S̨at́a̧ 24Kaž̨ıȷ́ ş̋ȩlov́ek ı́ḿeȩt pravo na otdıǩ '  |  R: 'Статья 24Каждый человек имеет право на отдых и дос'
+  27. L: 'S̨at́a̧ 25\r\nKaž̨ıȷ́ ş̋ȩlov́ek ı́ḿeȩt pravo na tako'  |  R: 'Статья 25\r\nКаждый человек имеет право на такой жиз'
+  28. L: 'S̨at́a̧ 26\r\nKaž̨ıȷ́ ş̋ȩlov́ek ı́ḿeȩt pravo na obra'  |  R: 'Статья 26\r\nКаждый человек имеет право на образован'
+  29. L: 'S̨at́a̧ 27\r\nKaž̨ıȷ́ ş̋ȩlov́ek ı́ḿeȩt pravo svobodn'  |  R: 'Статья 27\r\nКаждый человек имеет право свободно уча'
+  30. L: 'S̨at́a̧ 28Kaž̨ıȷ́ ş̋ȩlov́ek ı́ḿeȩt pravo na obs̋ȩs'  |  R: 'Статья 28Каждый человек имеет право на общественны'
+  31. L: 'S̨at́a̧ 29\r\nKaž̨ıȷ́ ş̋ȩlov́ek ı́ḿeȩt ob́azannoś̨ı '  |  R: 'Статья 29\r\nКаждый человек имеет обязанности перед '
+  32. L: 'S̨at́a̧ 30Ńış̋to v nas̨oa̧s̋ȩm Pravoglaśıı́ ńe moz'  |  R: 'Статья 30Ничто в настоящем Правогласии не может бы'
+HTML written to C:\Users\bulky\Projects\interslavic\udhr_rus_temp.html
+Generating PDF with Edge headless...
+PDF generated: C:\Users\bulky\Projects\interslavic\udhr_rus.pdf
+Size: 154 KB
+
+--- slk ---
+Left blocks: 72, Right blocks: 72
+Left sections: 32, Right sections: 32
+  1. L: 'Všeobeşne: preǧla:seńıe\r\nĺudskı:ǩ pr'  |  R: 'Všeobecné prehlásenie\r\nľudských prá'
+  2. L: 'PreambulaPretože uznańıe prıroz̧eneȷ́ doŭs̨oȷ́noś̨'  |  R: 'PreambulaPretože uznanie prirodzenej dôstojnosti a'
+  3. L: 'Ş̌la:nok 1Všeş̧ı ĺud́ıa sa rod́ıa slobodńı: a rovń'  |  R: 'Článok 1Všetci ľudia sa rodia slobodní a rovní v d'
+  4. L: 'Ş̌la:nok 2Kaž̨ı: ȩ nosıteĺom všetkı:ǩ pra:v a slob'  |  R: 'Článok 2Každý je nositeľom všetkých práv a slobôd,'
+  5. L: 'Ş̌la:nok 3Kaž̨ı: ma: pra:vo na z̋ıvot, slobodu a o'  |  R: 'Článok 3Každý má právo na život, slobodu a osobnú '
+  6. L: 'Ş̌la:nok 4Ńıkto nesmıe bış́ držanı: v otroştve ale'  |  R: 'Článok 4Nikto nesmie byť držaný v otroctve alebo n'
+  7. L: 'Ş̌la:nok 5Ńıkto nesmıe bış́ podrobovanı: muş̌eńıu '  |  R: 'Článok 5Nikto nesmie byť podrobovaný mučeniu alebo'
+  8. L: 'Ş̌la:nok 6Kaž̨ı: ma: pra:vo, abı bol všade uzna:va'  |  R: 'Článok 6Každý má právo, aby bol všade uznávaný jeh'
+  9. L: 'Ş̌la:nok 7Všeş̧ı su: rovńı: pred za:kn̆m a mau̧: p'  |  R: 'Článok 7Všetci sú rovní pred zákonom a majú právo '
+  10. L: 'Ş̌la:nok 8Kaž̨ı: ma: pra:vo, abı mu prı:slušne: vn'  |  R: 'Článok 8Každý má právo, aby mu príslušné vnútroštá'
+  11. L: 'Ş̌la:nok 9Ńıkto nesmıe bış́ svoȷ́voĺne zatknutı:, '  |  R: 'Článok 9Nikto nesmie byť svojvoľne zatknutý, zadrž'
+  12. L: 'Ş̌la:nok 10Kaž̨ı: ma: rovnake: pra:vo bış́ poşt́ıv'  |  R: 'Článok 10Každý má rovnaké právo byť poctivo a vere'
+  13. L: 'Ş̌la:nok 11\r\nKaž̨ı:, kto ȩ obvınenı: z'  |  R: 'Článok 11\r\nKaždý, kto je obvinený z tre'
+  14. L: 'Ş̌la:nok 12Ńıkto nesmıe bış́ vıs̨avenı: svoȷ́voĺne'  |  R: 'Článok 12Nikto nesmie byť vystavený svojvoľnému za'
+  15. L: 'Ş̌la:nok 13\r\nKaž̨ı: ma: pra:vo na slobo'  |  R: 'Článok 13\r\nKaždý má právo na slobodu po'
+  16. L: 'Ş̌la:nok 14\r\nKaž̨ı: ma: pra:vo vıǧĺadaş'  |  R: 'Článok 14\r\nKaždý má právo vyhľadať a po'
+  17. L: 'Ş̌la:nok 15\r\nKaž̨ı: ma: pra:vo na š̨a:t'  |  R: 'Článok 15\r\nKaždý má právo na štátnu prí'
+  18. L: 'Ş̌la:nok 16\r\nPlnolet́ı: muz̋ı a ženı ma'  |  R: 'Článok 16\r\nPlnoletí muži a ženy majú pr'
+  19. L: 'Ş̌la:nok 17\r\nKaž̨ı: ma: pra:vo vlas̨ńış'  |  R: 'Článok 17\r\nKaždý má právo vlastniť maje'
+  20. L: 'Ş̌la:nok 18Kaž̨ı: ma: pra:vo na slobodu mısleńıa, '  |  R: 'Článok 18Každý má právo na slobodu myslenia, svedo'
+  21. L: 'Ş̌la:nok 19Kaž̨ı: ma: pra:vo na slobodu presvedş̌e'  |  R: 'Článok 19Každý má právo na slobodu presvedčenia a '
+  22. L: 'Ş̌la:nok 20\r\nKaž̨e:mu ȩ zaruş̌ena: slob'  |  R: 'Článok 20\r\nKaždému je zaručená sloboda'
+  23. L: 'Ş̌la:nok 21\r\nKaž̨ı: ma: pra:vo zu:ş̌as̨'  |  R: 'Článok 21\r\nKaždý má právo zúčastniť sa'
+  24. L: 'Ş̌la:nok 22Kaž̨ı: ş̌lovek ma: ako ş̌len spl̆ş̌noś̨'  |  R: 'Článok 22Každý človek má ako člen spoločnosti práv'
+  25. L: 'Ş̌la:nok 23\r\nKaž̨ı: ma: pra:vo na pra:ş'  |  R: 'Článok 23\r\nKaždý má právo na prácu, na'
+  26. L: 'Ş̌la:nok 24Kaž̨ı: ma: pra:vo na odpoş̋ınok a na zo'  |  R: 'Článok 24Každý má právo na odpočinok a na zotaveni'
+  27. L: 'Ş̌la:nok 25\r\nKaž̨ı: ma: pra:vo na taku:'  |  R: 'Článok 25\r\nKaždý má právo na takú život'
+  28. L: 'Ş̌la:nok 26\r\nKaž̨ı: ma: pra:vo na vz̨el'  |  R: 'Článok 26\r\nKaždý má právo na vzdelanie.'
+  29. L: 'Ş̌la:nok 27\r\nKaž̨ı: ma: pra:vo slobodne'  |  R: 'Článok 27\r\nKaždý má právo slobodne sa z'
+  30. L: 'Ş̌la:nok 28Kaž̨ı: ma: pra:vo na to, abı vla:dol ta'  |  R: 'Článok 28Každý má právo na to, aby vládol taký spo'
+  31. L: 'Ş̌la:nok 29\r\nKaž̨ı: ma: povınnoś̨ı voş̋'  |  R: 'Článok 29\r\nKaždý má povinnosti voči spo'
+  32. L: 'Ş̌la:nok 30Ńış̌ v tomto preǧla:seńı: nemoŭže bış́ '  |  R: 'Článok 30Nič v tomto prehlásení nemôže byť vyklada'
+HTML written to C:\Users\bulky\Projects\interslavic\udhr_slk_temp.html
+Generating PDF with Edge headless...
+PDF generated: C:\Users\bulky\Projects\interslavic\udhr_slk.pdf
+Size: 136 KB
+
+--- slv ---
+Left blocks: 66, Right blocks: 66
+Left sections: 32, Right sections: 32
+  1. L: 'Splošna obznana ş̌lovekov́ıǩ\r\nprav́ış'  |  R: 'Splošna obznana človekovih\r\npravic</h'
+  2. L: 'UvodKer pŕıznańe pŕıroȩnega dos̨oa̧ns̨va ter enaḱı'  |  R: 'UvodKer priznanje prirojenega dostojanstva ter ena'
+  3. L: '1. ş̌lenVśı ĺudȩ se rod́ıo̧ svobodńı ter ı́mao̧ en'  |  R: '1. členVsi ljudje se rodijo svobodni ter imajo ena'
+  4. L: '2. ş̌lenVsakdo ȩ uprav́ış̌en do uz̋ıvańa vseǩ prav'  |  R: '2. členVsakdo je upravičen do uživanja vseh pravic'
+  5. L: '3. ş̌lenVsakdo ı́ma prav́ışo do z̋ıvĺeńa, do pros̨'  |  R: '3. členVsakdo ima pravico do življenja, do prostos'
+  6. L: '4. ş̌lenŃıkogar se ne sme držat́ı v sužeńs̨vu aĺı '  |  R: '4. členNikogar se ne sme držati v suženjstvu ali s'
+  7. L: '5. ş̌lenŃıkogar se ne sme muş̋ıt́ı aĺı z ńım ravna'  |  R: '5. členNikogar se ne sme mučiti ali z njim ravnati'
+  8. L: '6. ş̌lenVsakdo ı́ma povsod prav́ışo do pŕıznańa pr'  |  R: '6. členVsakdo ima povsod pravico do priznanja prav'
+  9. L: '7. ş̌lenVśı so enaḱı pred zakn̆m, vśı, brez razloş'  |  R: '7. členVsi so enaki pred zakonom, vsi, brez razloč'
+  10. L: '8. ş̌lenVsakdo ı́ma prav́ışo do uş̋ınkov́ıtega pra'  |  R: '8. členVsakdo ima pravico do učinkovitega pravnega'
+  11. L: '9. ş̌lenŃıkogar se ne sme samovoĺno zapret́ı, pŕıd'  |  R: '9. členNikogar se ne sme samovoljno zapreti, pridr'
+  12. L: '10. ş̌lenVsakdo ȩ pŕı odloş̌ańu o ńegov́ıǩ prav́ış'  |  R: '10. členVsakdo je pri odločanju o njegovih pravica'
+  13. L: '11. ş̌len\r\nVsakdo, ḱı ȩ obtožen kazńıve'  |  R: '11. člen\r\nVsakdo, ki je obtožen kaznive'
+  14. L: '12. ş̌lenŃıkogar se ne sme nadlegovat́ı s samovoĺń'  |  R: '12. členNikogar se ne sme nadlegovati s samovoljni'
+  15. L: '13. ş̌len\r\nVsakdo ı́ma prav́ışo do svob'  |  R: '13. člen\r\nVsakdo ima pravico do svobodn'
+  16. L: '14. ş̌len\r\nVsakdo ı́ma v druǵıǩ deželaǩ'  |  R: '14. člen\r\nVsakdo ima v drugih deželah p'
+  17. L: '15. ş̌len\r\nVsakdo ı́ma prav́ışo do drža'  |  R: '15. člen\r\nVsakdo ima pravico do državlj'
+  18. L: '16. ş̌len\r\nPolnoletńı mošḱı ı́n ženske'  |  R: '16. člen\r\nPolnoletni moški in ženske im'
+  19. L: '17. ş̌len\r\nVsakdo ı́ma prav́ışo ı́met́ı'  |  R: '17. člen\r\nVsakdo ima pravico imeti prem'
+  20. L: '18. ş̌lenVsakdo ı́ma prav́ışo do svobode ḿısĺı, ve'  |  R: '18. členVsakdo ima pravico do svobode misli, vesti'
+  21. L: '19. ş̌lenVsakdo ı́ma prav́ışo do svobode ḿıšĺeńa ı'  |  R: '19. členVsakdo ima pravico do svobode mišljenja in'
+  22. L: '20. ş̌len\r\nVsakdo ı́ma prav́ışo do svob'  |  R: '20. člen\r\nVsakdo ima pravico do svobode'
+  23. L: '21. ş̌len\r\nVsakdo ı́ma prav́ışo sodelov'  |  R: '21. člen\r\nVsakdo ima pravico sodelovati'
+  24. L: '22. ş̌lenVsakdo ı́ma kot ş̌lan družbe prav́ışo do '  |  R: '22. členVsakdo ima kot član družbe pravico do druž'
+  25. L: '23. ş̌len\r\nVsakdo ı́ma prav́ışo do dela'  |  R: '23. člen\r\nVsakdo ima pravico do dela, d'
+  26. L: '24. ş̌lenVsakdo ı́ma prav́ışo do poş̋ıtka ı́n pros'  |  R: '24. členVsakdo ima pravico do počitka in prostega '
+  27. L: '25. ş̌len\r\nVsakdo ı́ma prav́ışo do takš'  |  R: '25. člen\r\nVsakdo ima pravico do takšne'
+  28. L: '26. ş̌len\r\nVsakdo ı́ma prav́ışo do ı́zo'  |  R: '26. člen\r\nVsakdo ima pravico do izobraž'
+  29. L: '27. ş̌len\r\nVsakdo ı́ma prav́ışo svobodn'  |  R: '27. člen\r\nVsakdo ima pravico svobodno s'
+  30. L: '28. ş̌lenVsakdo ȩ uprav́ış̌en do družbenega ı́n me'  |  R: '28. členVsakdo je upravičen do družbenega in medna'
+  31. L: '29. ş̌len\r\nVsakdo ı́ma dolžnoś̨ı do sku'  |  R: '29. člen\r\nVsakdo ima dolžnosti do skupn'
+  32. L: '30. ş̌lenNobene dl̆ş̌be te Obznane ńı dopus̨no raz'  |  R: '30. členNobene določbe te Obznane ni dopustno razl'
+HTML written to C:\Users\bulky\Projects\interslavic\udhr_slv_temp.html
+Generating PDF with Edge headless...
+PDF generated: C:\Users\bulky\Projects\interslavic\udhr_slv.pdf
+Size: 130 KB
+
+--- srp ---
+Left blocks: 66, Right blocks: 66
+Left sections: 32, Right sections: 32
+  1. L: 'Ops̏ta obznana o prav́ıma\r\nş̏oveka<'  |  R: 'Opšta obznana o pravima\r\nčovekaI'
+  2. L: 'PredgovorBuduş̋ı da ȩ pŕıznavańe uroz̧̋enog dos̨oa'  |  R: 'PredgovorBudući da je priznavanje urođenog dostoja'
+  3. L: 'Ş̏lan 1Sva ĺudska b́ış̋a raz̧̋au̧ se slobodna ı́ ȩ'  |  R: 'Član 1Sva ljudska bića rađaju se slobodna i jednak'
+  4. L: 'Ş̏lan 2Svakom pŕıpadau̧ sva prava ı́ slobode progl'  |  R: 'Član 2Svakom pripadaju sva prava i slobode proglaš'
+  5. L: 'Ş̏lan 3Svako ı́ma pravo na z̏́ıvot, slobodu ı́ bez'  |  R: 'Član 3Svako ima pravo na život, slobodu i bezbedno'
+  6. L: 'Ş̏lan 4Ńıko se ne sme drz̏at́ı u rops̨vu ı́ĺı poş̧'  |  R: 'Član 4Niko se ne sme držati u ropstvu ili potčinje'
+  7. L: 'Ş̏lan 5Ńıko ne sme b́ıt́ı podvrgnut muş̏eńu ı́ĺı s'  |  R: 'Član 5Niko ne sme biti podvrgnut mučenju ili svire'
+  8. L: 'Ş̏lan 6Svako ı́ma pravo da svuda bude pŕıznat kao '  |  R: 'Član 6Svako ima pravo da svuda bude priznat kao pr'
+  9. L: 'Ş̏lan 7Sv́ı su pred zakn̆m ȩdnaḱı ı́ ı́mau̧ pravo '  |  R: 'Član 7Svi su pred zakonom jednaki i imaju pravo be'
+  10. L: 'Ş̏lan 8Svako ı́ma pravo da ga nadlez̏ńı narodńı su'  |  R: 'Član 8Svako ima pravo da ga nadležni narodni sudov'
+  11. L: 'Ş̏lan 9Ńıko ne sme b́ıt́ı proı́zvoĺno uǩaps̏en, pŕ'  |  R: 'Član 9Niko ne sme biti proizvoljno uhapšen, pritvo'
+  12. L: 'Ş̏lan 10Svako ı́ma potpuno ȩdnako pravo na prav́ış'  |  R: 'Član 10Svako ima potpuno jednako pravo na pravično'
+  13. L: 'Ş̏lan 11\r\nSvako ko ȩ optuz̏en za kŕıv́ı'  |  R: 'Član 11\r\nSvako ko je optužen za krivičn'
+  14. L: 'Ş̏lan 12Ńıko ne sme b́ıt́ı ı́zloz̏en proı́zvoĺnom '  |  R: 'Član 12Niko ne sme biti izložen proizvoljnom mešan'
+  15. L: 'Ş̏lan 13\r\nSvako ı́ma pravo na slobodu k'  |  R: 'Član 13\r\nSvako ima pravo na slobodu kre'
+  16. L: 'Ş̏lan 14\r\nSvako ı́ma pravo da traz̏́ı ı'  |  R: 'Član 14\r\nSvako ima pravo da traži i uži'
+  17. L: 'Ş̏lan 15\r\nSvako ı́ma pravo na drz̏avĺan'  |  R: 'Član 15\r\nSvako ima pravo na državljanst'
+  18. L: 'Ş̏lan 16\r\nPunoĺetńı mus̏karş́ı ı́ z̏ene'  |  R: 'Član 16\r\nPunoljetni muškarci i žene, be'
+  19. L: 'Ş̏lan 17\r\nSvako ı́ma pravo da poseduȩ ı'  |  R: 'Član 17\r\nSvako ima pravo da poseduje im'
+  20. L: 'Ş̏lan 18Svako ı́ma pravo na slobodu ḿısĺı, saveś̨ı'  |  R: 'Član 18Svako ima pravo na slobodu misli, savesti i'
+  21. L: 'Ş̏lan 19Svako ı́ma pravo na slobodu ḿıs̏ĺeńa ı́ ı́'  |  R: 'Član 19Svako ima pravo na slobodu mišljenja i izra'
+  22. L: 'Ş̏lan 20\r\nSvako ı́ma pravo na slobodu ḿ'  |  R: 'Član 20\r\nSvako ima pravo na slobodu mir'
+  23. L: 'Ş̏lan 21\r\nSvako ı́ma pravo da uş̏es̨vuȩ'  |  R: 'Član 21\r\nSvako ima pravo da učestvuje u'
+  24. L: 'Ş̏lan 22Svako, kao ş̏lan drus̏tva, ı́ma pravo na d'  |  R: 'Član 22Svako, kao član društva, ima pravo na društ'
+  25. L: 'Ş̏lan 23\r\nSvako ı́ma pravo na rad, na s'  |  R: 'Član 23\r\nSvako ima pravo na rad, na slo'
+  26. L: 'Ş̏lan 24Svako ı́ma pravo na odmor ı́ razn̆du, ukĺu'  |  R: 'Član 24Svako ima pravo na odmor i razonodu, uključ'
+  27. L: 'Ş̏lan 25\r\nSvako ı́ma pravo na z̏́ıvotńı'  |  R: 'Član 25\r\nSvako ima pravo na životni sta'
+  28. L: 'Ş̏lan 26\r\nSvako ı́ma pravo na obrazovań'  |  R: 'Član 26\r\nSvako ima pravo na obrazovanje'
+  29. L: 'Ş̏lan 27\r\nSvako ı́ma pravo slobodno sud'  |  R: 'Član 27\r\nSvako ima pravo slobodno sudje'
+  30. L: 'Ş̏lan 28Svako ı́ma pravo na drus̏tveńı ı́ mez̧̋una'  |  R: 'Član 28Svako ima pravo na društveni i međunarodni '
+  31. L: 'Ş̏lan 29\r\nSvako ı́ma duz̏noś̨ı prema za'  |  R: 'Član 29\r\nSvako ima dužnosti prema zajed'
+  32. L: 'Ş̏lan 30Ńıs̏ta se u ovoȷ́ Obznańı ne moz̏e tumaş̏́'  |  R: 'Član 30Ništa se u ovoj Obznani ne može tumačiti ka'
+HTML written to C:\Users\bulky\Projects\interslavic\udhr_srp_temp.html
+Generating PDF with Edge headless...
+PDF generated: C:\Users\bulky\Projects\interslavic\udhr_srp.pdf
+Size: 132 KB
+
+--- ukr ---
+Left blocks: 74, Right blocks: 74
+Left sections: 32, Right sections: 32
+  1. L: 'Zaǧaĺne pravoǧlašenńa prav\r\nĺudını</h'  |  R: 'Загальне правоглашення прав\r\nлюдини<'
+  2. L: 'PeredmovaBeruş̋ı do uvaǧı, šş̋o vıznanńa g̋ıdnoś̨ı'  |  R: 'ПередмоваБеручи до уваги, що визнання гідності, як'
+  3. L: 'S̨att́a 1Vśı ĺudı narož̧uu̧ş́a v́ıĺnımı ı́ ŕıvnımı'  |  R: 'Стаття 1Всі люди народжуються вільними і рівними у'
+  4. L: 'S̨att́a 2Kožna ĺudına povınna matı vśı prava ı́ vś'  |  R: 'Стаття 2Кожна людина повинна мати всі права і всі '
+  5. L: 'S̨att́a 3Kožna ĺudına maȩ pravo na žıtt́a, na svob'  |  R: 'Стаття 3Кожна людина має право на життя, на свобод'
+  6. L: 'S̨att́a 4Ńıǩto ne povınen utrımuvatıśa v rabs̨v́ı '  |  R: 'Стаття 4Ніхто не повинен утримуватися в рабстві аб'
+  7. L: 'S̨att́a 5Ńıǩto ne povınen zaznavatı tortur abo žor'  |  R: 'Стаття 5Ніхто не повинен зазнавати тортур або жорс'
+  8. L: 'S̨att́a 6Kožna ĺudına, de b vona ne znaǩodılaśa, m'  |  R: 'Стаття 6Кожна людина, де б вона не знаходилася, ма'
+  9. L: 'S̨att́a 7Vśı ĺudı ŕıvńı pered zakn̆m ı́ mau̧t́ pra'  |  R: 'Стаття 7Всі люди рівні перед законом і мають право'
+  10. L: 'S̨att́a 8Kožna ĺudına maȩ pravo na d́ıȩve pn̆vlenń'  |  R: 'Стаття 8Кожна людина має право на дієве поновлення'
+  11. L: 'S̨att́a 9Ńıǩto ne može zaznavatı bezṕıds̨avnoǧo za'  |  R: 'Стаття 9Ніхто не може зазнавати безпідставного зах'
+  12. L: 'S̨att́a 10Kožna ĺudına, dĺa vıznaş̋enńa ı̧ı̧ prav '  |  R: 'Стаття 10Кожна людина, для визначення її прав і об'
+  13. L: 'S̨att́a 11\r\nKožna ĺudına, obvınuvaş̋ena'  |  R: 'Стаття 11\r\nКожна людина, обвинувачена у'
+  14. L: 'S̨att́a 12Ńıǩto ne može zaznavatı bezṕıds̨avnoǧo v'  |  R: 'Стаття 12Ніхто не може зазнавати безпідставного вт'
+  15. L: 'S̨att́a 13\r\nKožna ĺudına maȩ pravo v́ıĺ'  |  R: 'Стаття 13\r\nКожна людина має право вільн'
+  16. L: 'S̨att́a 14\r\nKožna ĺudına maȩ pravo šuka'  |  R: 'Стаття 14\r\nКожна людина має право шукат'
+  17. L: 'S̨att́a 15\r\nKožna ĺudına maȩ pravo na ǧ'  |  R: 'Стаття 15\r\nКожна людина має право на гр'
+  18. L: 'S̨att́a 16\r\nŞ̋l̆v́ıkı ı́ z̋ınkı, šş̋o d'  |  R: 'Стаття 16\r\nЧоловіки і жінки, що досягли'
+  19. L: 'S̨att́a 17\r\nKožna ĺudına maȩ pravo vl̆d'  |  R: 'Стаття 17\r\nКожна людина має право волод'
+  20. L: 'S̨att́a 18Kožna ĺudına maȩ pravo na svobodu dumkı,'  |  R: 'Стаття 18Кожна людина має право на свободу думки, '
+  21. L: 'S̨att́a 19Kožna ĺudına maȩ pravo na svobodu pereko'  |  R: 'Стаття 19Кожна людина має право на свободу перекон'
+  22. L: 'S̨att́a 20\r\nKožna ĺudına maȩ pravo na s'  |  R: 'Стаття 20\r\nКожна людина має право на св'
+  23. L: 'S̨att́a 21\r\nKožna ĺudına maȩ pravo brat'  |  R: 'Стаття 21\r\nКожна людина має право брати'
+  24. L: 'S̨att́a 22Kožna ĺudına, a̧k ş̋len susṕıĺs̨va, maȩ '  |  R: 'Стаття 22Кожна людина, як член суспільства, має пр'
+  25. L: 'S̨att́a 23\r\nKožna ĺudına maȩ pravo na p'  |  R: 'Стаття 23\r\nКожна людина має право на пр'
+  26. L: 'S̨att́a 24Kožna ĺudına maȩ pravo na v́ıdpoş̋ınok ı'  |  R: 'Стаття 24Кожна людина має право на відпочинок і до'
+  27. L: 'S̨att́a 25\r\nKožna ĺudına maȩ pravo na t'  |  R: 'Стаття 25\r\nКожна людина має право на та'
+  28. L: 'S̨att́a 26\r\nKožna ĺudına maȩ pravo na o'  |  R: 'Стаття 26\r\nКожна людина має право на ос'
+  29. L: 'S̨att́a 27\r\nKožna ĺudına maȩ pravo v́ıĺ'  |  R: 'Стаття 27\r\nКожна людина має право вільн'
+  30. L: 'S̨att́a 28Kožna ĺudına maȩ pravo na ǧromadśkıȷ́ ı́'  |  R: 'Стаття 28Кожна людина має право на громадський і м'
+  31. L: 'S̨att́a 29\r\nKožna ĺudına maȩ obova̧zkı'  |  R: 'Стаття 29\r\nКожна людина має обов’язки п'
+  32. L: 'S̨att́a 30Ńıšş̋o v ş́omu Pravoǧlašenńı ne može but'  |  R: 'Стаття 30Ніщо в цьому Правоглашенні не може бути в'
+HTML written to C:\Users\bulky\Projects\interslavic\udhr_ukr_temp.html
+Generating PDF with Edge headless...
+PDF generated: C:\Users\bulky\Projects\interslavic\udhr_ukr.pdf
+Size: 155 KB
+
+All done!

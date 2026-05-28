@@ -1,0 +1,38 @@
+Name: Church Slavonic words are transliterated to ASCII
+Steps:
+- {Given: I have a word <before_transliteration>}
+- {When: I transliterate word to ASCII}
+- {Then: I must get ASCII transliterated word <ascii_transliterated>}
+- {When: I transliterate ASCII word to dz-ASCII}
+- {Then: I must get dz-ASCII transliterated word <dz_ascii_transliterated>}
+- {When: I transliterate ASCII word to compact-ASCII}
+- {Then: I must get compact-ASCII transliterated word <compact_ascii_transliterated>}
+- {When: I transliterate compact-ASCII word to Unicode}
+- {Then: I must get Unicode transliterated word <compact_unicode_transliterated>}
+- {When: I transliterate ASCII word to Unicode}
+- {Then: I must get Unicode transliterated word <unicode_transliterated>}
+Examples:
+- Table:
+    Parameters: [before_transliteration, ascii_transliterated, dz_ascii_transliterated, compact_ascii_transliterated, compact_unicode_transliterated, unicode_transliterated]
+    Values:
+    - [въ, v, v, v, v, v]
+    - [єди́нъ, jed'yn, jedin, jedin, ȩd́ın, ȩd́ın]
+    - [ѡ, o, o, o, o, o]
+    - [ѳѵміа́мъ, f'ym'yam, fimiam, fimiam, f́ıḿıam, f́ıḿıam]
+    - [ѱалти́рь, psalt'yr', psaltir', psaltir', psalt́ıŕ, psalt́ıŕ]
+    - [мѣшко́м, m'eshkom, m'eshkom, m'eshkom, ḿeškom, ḿeškom]
+    - [вѣ́сь, v'es', v'es', v'es', v́eś, v́eś]
+    - [рѣцѣ́, r'et|s'e, r'ec'e, r'ec'e, ŕeş́e, ŕeş́e]
+    - [лѣсъ, l'es, l'es, l'es, ĺes, ĺes]
+    - [свѣ́жій, sv'ezh'yj, sv'ezhij, sv'ezhij, sv́ez̋ıȷ́, sv́ez̋ıȷ́]
+    - [вѣ́тръ, v'etr, v'etr, v'etr, v́etr, v́etr]
+    - [хлѣ́бъ, khl'eb, khl'eb, khl'eb, ǩĺeb, ǩĺeb]
+    - [і҆ере́й, '''yjer''ej', ijer'ej, ijer'ej, ı́ȩŕeȷ́, ı́ȩŕeȷ́]
+    - [сꙋббѡ́тꙋ, subbotu, subbotu, subbotu, subbotu, subbotu]
+    - [ѻ́нъ, 'on', 'on', 'on', 'on', 'on']
+    - [ма́лꙋю, maluju, maluju, maluju, maluu̧, maluu̧]
+    - [ѿ, ot, ot, ot, ot, ot]
+    - [ꙗ́кѡ, jako, jako, jako, a̧ko, a̧ko]
+    - [деревѧ́нномъ, d'er'eve~nnom, d'er'eve~nnom, d'er'eve~nnom, d́eŕevẽnnom, d́eŕevẽnnom]
+    - [пꙋтѝ, put'y, puti, puti, put́ı, put́ı]
+    - [ве́черъ, v'et|sh'er, v'ech'er, v'ech'er, v́eş̋er, v́eş̋er]

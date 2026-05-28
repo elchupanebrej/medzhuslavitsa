@@ -1,0 +1,49 @@
+Name: Russian words are transliterated to ASCII
+Steps:
+- {Given: I have a word <before_transliteration>}
+- {When: I transliterate word to ASCII}
+- {Then: I must get ASCII transliterated word <ascii_transliterated>}
+- {When: I transliterate ASCII word to dz-ASCII}
+- {Then: I must get dz-ASCII transliterated word <dz_ascii_transliterated>}
+- {When: I transliterate ASCII word to compact-ASCII}
+- {Then: I must get compact-ASCII transliterated word <compact_ascii_transliterated>}
+- {When: I transliterate compact-ASCII word to Unicode}
+- {Then: I must get Unicode transliterated word <compact_unicode_transliterated>}
+- {When: I transliterate ASCII word to Unicode}
+- {Then: I must get Unicode transliterated word <unicode_transliterated>}
+Examples:
+- Table:
+    Parameters: [before_transliteration, ascii_transliterated, dz_ascii_transliterated, compact_ascii_transliterated, compact_unicode_transliterated, unicode_transliterated]
+    Values:
+    - [яблоко, jabloko, jabloko, jabloko, a̧bloko, a̧bloko]
+    - [единство, jed'ynstvo, jedinstvo, jedinstvo, ȩd́ıns̨vo, ȩd́ınstvo]
+    - [ёжик, jozh'yk, jozhik, jozhik, o̧z̋ık, o̧z̋ık]
+    - [юноша, junosha, junosha, junosha, u̧noša, u̧noša]
+    - [пять, p'at', p'at', p'at', ṕat́, ṕat́]
+    - [семья, s'em'ja, s'em'ja, s'em'ja, śeḿa̧, śeḿa̧]
+    - [съесть, sjest', sjest', sjest', sȩś̨, sȩst́]
+    - [объект, objekt, objekt, objekt, obȩkt, obȩkt]
+    - [подъезд, podjezd, podjezd, podjezd, podȩz̨, podȩzd]
+    - [город, gorod, gorod, grwd, gr̆d, gorod]
+    - [украина, ukra'yna, ukraina, ukraina, ukraı́na, ukraı́na]
+    - [киев, k'yjev, kijev, kijev, ḱıȩv, ḱıȩv]
+    - [львов, l'vov, l'vov, l'vov, ĺvov, ĺvov]
+    - [харков, kharkov, kharkov, kharkov, ǩarkov, ǩarkov]
+    - [одесса, od'essa, od'essa, od'essa, od́essa, od́essa]
+    - [край, kraj, kraj, kraj, kraȷ́, kraȷ́]
+    - [история, '''ystor''yja', istorija, istorija, ı́s̨oŕıa̧, ı́stoŕıa̧]
+    - [ночь, not|sh', noch', noch', noş̋, noş̋]
+    - [церковь, t|s'erkov', c'erkov', c'erkov', ş́erkov́, ş́erkov́]
+    - [шмель, shm'el', shm'el', shm'el', šḿeĺ, šḿeĺ]
+    - [ш|таны, sh|tany, sh|tany, shtany, š̨anı, š̨anı]
+    - [щука, sh'uka, sh'uka, sh'uka, s̋uka, s̋uka]
+    - [ре~ка, r'e~ka, r'e~ka, r'e~ka, ŕẽka, ŕẽka]
+    - [историей, '''ystor''yjej', istorijej, istorijej, ı́s̨oŕıȩȷ́, ı́stoŕıȩȷ́]
+    - [в, v, v, v, v, v]
+    - [её, jejo, jejo, jejo, ȩo̧, ȩo̧]
+    - [льох, l'okh, l'okh, l'okh, ĺoǩ, ĺoǩ]
+    - [гомон, gomon, gomon, gmwn, gm̆n, gomon]
+    - [звонок, zvonok, zvonok, zvnwk, zvn̆k, zvonok]
+    - [лещ, l'esh', l'esh', l'esh', ĺes̋, ĺes̋]
+    - [йота, jota, jota, jota, o̧ta, o̧ta]
+    - ['`шар', '`shar', '`shar', '`shar', s̏ar, s̏ar]

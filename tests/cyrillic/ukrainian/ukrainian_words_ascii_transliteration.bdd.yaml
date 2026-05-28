@@ -1,0 +1,53 @@
+Name: Ukrainian words are transliterated to ASCII
+Steps:
+- {Given: I have a word <before_transliteration>}
+- {When: I transliterate word to ASCII}
+- {Then: I must get ASCII transliterated word <ascii_transliterated>}
+- {When: I transliterate ASCII word to dz-ASCII}
+- {Then: I must get dz-ASCII transliterated word <dz_ascii_transliterated>}
+- {When: I transliterate ASCII word to compact-ASCII}
+- {Then: I must get compact-ASCII transliterated word <compact_ascii_transliterated>}
+- {When: I transliterate compact-ASCII word to Unicode}
+- {Then: I must get Unicode transliterated word <compact_unicode_transliterated>}
+- {When: I transliterate ASCII word to Unicode}
+- {Then: I must get Unicode transliterated word <unicode_transliterated>}
+Examples:
+- Table:
+    Parameters: [before_transliteration, ascii_transliterated, dz_ascii_transliterated, compact_ascii_transliterated, compact_unicode_transliterated, unicode_transliterated]
+    Values:
+    - [яблуко, jabluko, jabluko, jabluko, a̧bluko, a̧bluko]
+    - [єдність, jedn'yst', jednist', jednist', ȩdńıś̨, ȩdńıst́]
+    - [їжак, j'yzhak, jizhak, jizhak, ı̧žak, ı̧žak]
+    - [юнак, junak, junak, junak, u̧nak, u̧nak]
+    - [п'ять, pjat', pjat', pjat', pa̧t́, pa̧t́]
+    - [сім'я, s'ymja, simja, simja, śıma̧, śıma̧]
+    - [з'їсти, zj'ysty, zjisty, zjisty, zı̧s̨ı, zı̧stı]
+    - [об'єкт, objekt, objekt, objekt, obȩkt, obȩkt]
+    - [під'їзд, p'ydj'yzd, pidjizd, pidjizd, ṕıdı̧z̨, ṕıdı̧zd]
+    - [місто, m'ysto, misto, misto, ḿıs̨o, ḿısto]
+    - [україна, ukraj'yna, ukrajina, ukrajina, ukraı̧na, ukraı̧na]
+    - [київ, kyj'yv, kyjiv, kyjiv, kıı̧v, kıı̧v]
+    - [львів, l'v'yv, l'viv, l'viv, ĺv́ıv, ĺv́ıv]
+    - [харків, khark'yv, kharkiv, kharkiv, ǩarḱıv, ǩarḱıv]
+    - [одеса, odesa, odesa, odesa, odesa, odesa]
+    - [край, kraj, kraj, kraj, kraȷ́, kraȷ́]
+    - [історія, '''ystor''yja', istorija, istorija, ı́s̨oŕıa̧, ı́stoŕıa̧]
+    - [ніч, n'yt|sh', nich', nich', ńış̋, ńış̋]
+    - [церква, t|serkva, cerkva, cerkva, şerkva, şerkva]
+    - [джміль, dzhm'yl', dzhmil', xhmil', ž̧ḿıĺ, džḿıĺ]
+    - [штани, shtany, shtany, shtany, š̨anı, štanı]
+    - [щука, sh|t|sh'uka, sh|ch'uka, shch'uka, šş̋uka, š̲ş̲̋uka]
+    - [історією, '''ystor''yjeju', istorijeju, istorijeju, ı́s̨oŕıȩu̧, ı́stoŕıȩu̧]
+    - [в, v, v, v, v, v]
+    - [її, j'yj'y, jiji, jiji, ı̧ı̧, ı̧ı̧]
+    - [льох, l'okh, l'okh, l'okh, ĺoǩ, ĺoǩ]
+    - [лєщ, l'esh|t|sh', l'esh|ch', l'eshch', ĺešş̋, ĺeš̲ş̲̋]
+    - [йота, jota, jota, jota, o̧ta, o̧ta]
+    - [шар, shar, shar, shar, šar, šar]
+    - [здоров'я, zdorovja, zdorovja, zdrwvja, z̨r̆va̧, zdorova̧]
+    - ['', '', '', '', '', '']
+    - [а, a, a, a, a, a]
+    - [яяя, jajaja, jajaja, jajaja, a̧a̧a̧, a̧a̧a̧]
+    - [щастя, sh|t|sh'ast'a, sh|ch'ast'a, shch'ast'a, šş̋aś̨a, š̲ş̲̋ast́a]
+    - [дзвін, dzv'yn, dzvin, xvin, z̧v́ın, dzv́ın]
+    - [ксерокс, kseroks, kseroks, kseroks, kseroks, kseroks]

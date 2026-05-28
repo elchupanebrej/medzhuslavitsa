@@ -1,0 +1,50 @@
+Name: Bulgarian words are transliterated to ASCII
+Steps:
+- {Given: I have a word <before_transliteration>}
+- {When: I transliterate word to ASCII}
+- {Then: I must get ASCII transliterated word <ascii_transliterated>}
+- {When: I transliterate ASCII word to dz-ASCII}
+- {Then: I must get dz-ASCII transliterated word <dz_ascii_transliterated>}
+- {When: I transliterate ASCII word to compact-ASCII}
+- {Then: I must get compact-ASCII transliterated word <compact_ascii_transliterated>}
+- {When: I transliterate compact-ASCII word to Unicode}
+- {Then: I must get Unicode transliterated word <compact_unicode_transliterated>}
+- {When: I transliterate ASCII word to Unicode}
+- {Then: I must get Unicode transliterated word <unicode_transliterated>}
+Examples:
+- Table:
+    Parameters: [before_transliteration, ascii_transliterated, dz_ascii_transliterated, compact_ascii_transliterated, compact_unicode_transliterated, unicode_transliterated]
+    Values:
+    - [ябълка, jab`ylka, jab`ylka, jab`ylka, a̧b`ılka, a̧b ̀ılka]
+    - [единство, ed'ynstvo, edinstvo, edinstvo, ed́ıns̨vo, ed́ınstvo]
+    - [таралеж, taralezh, taralezh, taralezh, taralež, taralež]
+    - [юнак, junak, junak, junak, u̧nak, u̧nak]
+    - [пет, pet, pet, pet, pet, pet]
+    - [семейство, semejstvo, semejstvo, semejstvo, semeȷ́s̨vo, semeȷ́stvo]
+    - [ям, jam, jam, jam, a̧m, a̧m]
+    - [обект, obekt, obekt, obekt, obekt, obekt]
+    - [вход, vkhod, vkhod, vkhod, vǩod, vǩod]
+    - [град, grad, grad, grad, grad, grad]
+    - [украйна, ukrajna, ukrajna, ukrajna, ukraȷ́na, ukraȷ́na]
+    - [киев, k'yev, kiev, kiev, ḱıev, ḱıev]
+    - [львов, l'vov, l'vov, l'vov, ĺvov, ĺvov]
+    - [харков, kharkov, kharkov, kharkov, ǩarkov, ǩarkov]
+    - [одеса, odesa, odesa, odesa, odesa, odesa]
+    - [край, kraj, kraj, kraj, kraȷ́, kraȷ́]
+    - [история, '''ystor''yja', istorija, istorija, ı́s̨oŕıa̧, ı́stoŕıa̧]
+    - [нощ, nosh|t, nosh|t, nosht, noš̨, noš̨]
+    - [църква, t|s`yrkva, c`yrkva, c`yrkva, ş`ırkva, ş ̀ırkva]
+    - [шмел, shmel, shmel, shmel, šmel, šmel]
+    - [щука, sh|tuka, sh|tuka, shtuka, š̨uka, š̨uka]
+    - [ре~ка, re~ka, re~ka, re~ka, rẽka, rẽka]
+    - [историята, '''ystor''yjata', istorijata, istorijata, ı́s̨oŕıa̧ta, ı́stoŕıa̧ta]
+    - [у, u, u, u, u, u]
+    - [нея, neja, neja, neja, nea̧, nea̧]
+    - [леш, lesh, lesh, lesh, leš, leš]
+    - [йота, jota, jota, jota, o̧ta, o̧ta]
+    - [шар, shar, shar, shar, šar, šar]
+    - [жак, zhak, zhak, zhak, žak, žak]
+    - [любов, l'ubov, l'ubov, l'ubov, ĺubov, ĺubov]
+    - [него, nego, nego, nego, nego, nego]
+    - [кирилица, k'yr'yl'yt|sa, kirilica, kirilica, ḱıŕıĺışa, ḱıŕıĺışa]
+    - [джем, dzhem, dzhem, xhem, ž̧em, džem]

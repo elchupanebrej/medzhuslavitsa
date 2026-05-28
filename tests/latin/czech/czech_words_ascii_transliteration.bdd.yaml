@@ -1,0 +1,52 @@
+Name: Czech words are transliterated to ASCII
+Steps:
+- {Given: I have a word <before_transliteration>}
+- {When: I transliterate word to ASCII}
+- {Then: I must get ASCII transliterated word <ascii_transliterated>}
+- {When: I transliterate ASCII word to dz-ASCII}
+- {Then: I must get dz-ASCII transliterated word <dz_ascii_transliterated>}
+- {When: I transliterate ASCII word to compact-ASCII}
+- {Then: I must get compact-ASCII transliterated word <compact_ascii_transliterated>}
+- {When: I transliterate compact-ASCII word to Unicode}
+- {Then: I must get Unicode transliterated word <compact_unicode_transliterated>}
+- {When: I transliterate ASCII word to Unicode}
+- {Then: I must get Unicode transliterated word <unicode_transliterated>}
+Examples:
+- Table:
+    Parameters: [before_transliteration, ascii_transliterated, dz_ascii_transliterated, compact_ascii_transliterated, compact_unicode_transliterated, unicode_transliterated]
+    Values:
+    - [jablko, jablko, jablko, jablko, a̧blko, a̧blko]
+    - [jednota, jednota, jednota, jednota, ȩdnota, ȩdnota]
+    - [jež, jezh, jezh, jezh, ȩž, ȩž]
+    - [junák, 'juna:k', 'juna:k', 'juna:k', 'u̧na:k', 'u̧na:k']
+    - [pět, pjet, pjet, pjet, pȩt, pȩt]
+    - [rodina, rodina, rodina, rodina, rod́ına, rod́ına]
+    - [sníst, 'sni:st', 'sni:st', 'sni:st', 'sńı:s̨', 'sńı:st']
+    - [objekt, objekt, objekt, objekt, obȩkt, obȩkt]
+    - [vchod, vkhod, vkhod, vkhod, vǩod, vǩod]
+    - [město, mn'esto, mn'esto, mn'esto, mńes̨o, mńesto]
+    - [ukrajina, ukrajina, ukrajina, ukrajina, ukraı̧na, ukraı̧na]
+    - [kyjev, kyjev, kyjev, kyjev, kıȩv, kıȩv]
+    - [lvov, lvov, lvov, lvov, lvov, lvov]
+    - [charkov, kharkov, kharkov, kharkov, ǩarkov, ǩarkov]
+    - [oděsa, od'esa, od'esa, od'esa, od́esa, od́esa]
+    - [kraj, kraj, kraj, kraj, kraȷ́, kraȷ́]
+    - [historie, ghistorye, ghistorye, ghistorye, g̋ıs̨orıe, g̋ıstorıe]
+    - [noc, not|s, noc, noc, noş, noş]
+    - [kostel, kostel, kostel, kostel, kos̨el, kostel]
+    - [čmelák, 't|shmela:k', 'chmela:k', 'chmela:k', 'ş̌mela:k', 'ş̌mela:k']
+    - [umění, 'umn''eni:', 'umn''eni:', 'umn''eni:', 'umńeńı:', 'umńeńı:']
+    - [řeka, '`rzheka', '`rzheka', '`rzheka', r̀žeka, r̀žeka]
+    - [historií, 'ghistoryi:', 'ghistoryi:', 'ghistoryi:', 'g̋ıs̨orıı́:', 'g̋ıstorıı́:']
+    - [u, u, u, u, u, u]
+    - [její, 'jeji:', 'jeji:', 'jeji:', 'ȩı̧:', 'ȩı̧:']
+    - [les, les, les, les, les, les]
+    - [jota, jota, jota, jota, o̧ta, o̧ta]
+    - [šar, shar, shar, shar, šar, šar]
+    - [žák, 'zha:k', 'zha:k', 'zha:k', 'ža:k', 'ža:k']
+    - [láska, 'la:ska', 'la:ska', 'la:ska', 'la:ska', 'la:ska']
+    - [jeho, jegho, jegho, jegho, ȩǧo, ȩǧo]
+    - [cyrilice, t|syrylit|se, cyrylice, cyrylice, şırıĺışe, şırıĺışe]
+    - [džem, dzhem, dzhem, xhem, ž̧em, džem]
+    - [žena, zhena, zhena, zhena, žena, žena]
+    - [ves, ves, ves, ves, ves, ves]

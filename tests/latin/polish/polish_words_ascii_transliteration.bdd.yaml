@@ -1,0 +1,56 @@
+Name: Polish words are transliterated to ASCII
+Steps:
+- {Given: I have a word <before_transliteration>}
+- {When: I transliterate word to ASCII}
+- {Then: I must get ASCII transliterated word <ascii_transliterated>}
+- {When: I transliterate ASCII word to dz-ASCII}
+- {Then: I must get dz-ASCII transliterated word <dz_ascii_transliterated>}
+- {When: I transliterate ASCII word to compact-ASCII}
+- {Then: I must get compact-ASCII transliterated word <compact_ascii_transliterated>}
+- {When: I transliterate compact-ASCII word to Unicode}
+- {Then: I must get Unicode transliterated word <compact_unicode_transliterated>}
+- {When: I transliterate ASCII word to Unicode}
+- {Then: I must get Unicode transliterated word <unicode_transliterated>}
+Examples:
+- Table:
+    Parameters: [before_transliteration, ascii_transliterated, dz_ascii_transliterated, compact_ascii_transliterated, compact_unicode_transliterated, unicode_transliterated]
+    Values:
+    - [jabłko, jab`lko, jab`lko, jab`lko, a̧bl̀ko, a̧bl̀ko]
+    - [czoło, t|`sh`lw, '`ch`lw', '`ch`lw', ş̏l̏, ş̏l̏]
+    - [jedność, jednosh't|sh', jednosh'ch', jednosh'ch', ȩdnos̋ş̋, ȩdnos̋ş̋]
+    - [jeż, je`zh, je`zh, je`zh, ȩz̏, ȩz̏]
+    - [junak, junak, junak, junak, u̧nak, u̧nak]
+    - [pięć, pje~t|sh', pje~ch', pje~ch', pȩ̃ş̋, pȩ̃ş̋]
+    - [rodzina, rod|zhina, roxhina, roxhina, roz̧̋ına, roz̧̋ına]
+    - [zjeść, zjesh't|sh', zjesh'ch', zjesh'ch', zȩs̋ş̋, zȩs̋ş̋]
+    - [obiekt, objekt, objekt, objekt, obȩkt, obȩkt]
+    - [wejście, vejsh'kh'e, vejsh'kh'e, vejsh'kh'e, veȷ́s̋k̋e, veȷ́s̋k̋e]
+    - [miasto, m'asto, m'asto, m'asto, ḿas̨o, ḿasto]
+    - [ukraina, ukrajna, ukrajna, ukrajna, ukraȷ́na, ukraȷ́na]
+    - [kijów, kijuv, kijuv, kijuv, ḱıu̧v, ḱıu̧v]
+    - [lwów, lvuv, lvuv, lvuv, lvuv, lvuv]
+    - [charków, kharkuv, kharkuv, kharkuv, ǩarkuv, ǩarkuv]
+    - [odesa, odesa, odesa, odesa, odesa, odesa]
+    - [kraj, kraj, kraj, kraj, kraȷ́, kraȷ́]
+    - [historia, ghistorja, ghistorja, ghistorja, g̋ıs̨ora̧, g̋ıstora̧]
+    - [noc, not|s, noc, noc, noş, noş]
+    - [cerkiew, t|serkjev, cerkjev, cerkjev, şerkȩv, şerkȩv]
+    - [trzmiel, t`zhm'el, t`zhm'el, t`zhm'el, tz̏ḿel, tz̏ḿel]
+    - [sztuka, '`shtuka', '`shtuka', '`shtuka', s̏tuka, s̏tuka]
+    - [rzeka, '`zheka', '`zheka', '`zheka', z̏eka, z̏eka]
+    - [historią, ghistorja~, ghistorja~, ghistorja~, g̋ıs̨orã̧, g̋ıstorã̧]
+    - [u, u, u, u, u, u]
+    - [jej, jej, jej, jej, ȩȷ́, ȩȷ́]
+    - [leś, lesh', lesh', lesh', les̋, les̋]
+    - [jota, jota, jota, jota, o̧ta, o̧ta]
+    - [szar, '`shar', '`shar', '`shar', s̏ar, s̏ar]
+    - [uczeń, ut|`shen', u`chen', u`chen', uş̏eń, uş̏eń]
+    - [miłość, mi`losh't|sh', mi`losh'ch', mi`losh'ch', ḿıl̀os̋ş̋, ḿıl̀os̋ş̋]
+    - [niego, n'ego, n'ego, n'ego, ńego, ńego]
+    - [cyrylica, t|syrylit|sa, cyrylica, cyrylica, şırıĺışa, şırıĺışa]
+    - [dżem, d|`zhem, '`xhem', '`xhem', z̧̏em, z̧̏em]
+    - [żena, '`zhena', '`zhena', '`zhena', z̏ena, z̏ena]
+    - [wieś, vjesh', vjesh', vjesh', vȩs̋, vȩs̋]
+    - [świat, sh'vjat, sh'vjat, sh'vjat, s̋va̧t, s̋va̧t]
+    - [czoło, t|`sh`lw, '`ch`lw', '`ch`lw', ş̏l̏, ş̏l̏]
+    - [ręka, re~ka, re~ka, re~ka, rẽka, rẽka]

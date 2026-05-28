@@ -1,0 +1,40 @@
+Name: Ukrainian words are transliterated to ASCII
+Steps:
+- {Given: I have a word <before_unicode_transliteration>}
+- {When: I transliterate it to Unicode}
+- {Then: I must get word <after_unicode_transliteration>}
+Examples:
+- Table:
+    Parameters: [before_unicode_transliteration, after_unicode_transliteration]
+    Values:
+    - [y~, ı̃]
+    - [e~, ẽ]
+    - [a~, ã]
+    - [o~, õ]
+    - [u~, ũ]
+    - ['@~', '@̃']
+    - [sh'y~, s̋ı̃]
+    - [sh'e~, s̋ẽ]
+    - [sh'a~, s̋ã]
+    - [sh'o~, s̋õ]
+    - [sh'u~, s̋ũ]
+    - [jy~, ı̧̃]
+    - [je~, ȩ̃]
+    - [ja~, ã̧]
+    - [jo~, õ̧]
+    - [ju~, ũ̧]
+    - [sh'jy~, s̋ı̧̃]
+    - [sh'je~, s̋ȩ̃]
+    - [sh'ja~, s̋ã̧]
+    - [sh'jo~, s̋õ̧]
+    - [sh'ju~, s̋ũ̧]
+    - [yw, ı̆]
+    - [ew, ĕ]
+    - [aw, ă]
+    - [ow, ŏ]
+    - [uw, ŭ]
+    - [sh'yw, s̋ı̆]
+    - [sh'ew, s̋ĕ]
+    - [sh'aw, s̋ă]
+    - [sh'ow, s̋ŏ]
+    - [sh'uw, s̋ŭ]
